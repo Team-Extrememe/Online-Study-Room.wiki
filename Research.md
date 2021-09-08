@@ -1,5 +1,3 @@
-
-***
 # 1.Initial Background Research
    * sadadadadasd
    * sadasdasdad
