@@ -6,7 +6,7 @@
 [Interviews and Results]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Requirement#interviews-and-results
 
 # **Rearch**
-## 1. [Initial Background Research]
+###  1. [Initial Background Research]
 ## 2. [Additional Background Research]
 ## 3. [Domain Space]
 ## 4. [Possible User Scenarios]
