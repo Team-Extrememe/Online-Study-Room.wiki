@@ -6,10 +6,10 @@
 [Interviews and Results]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Requirement#interviews-and-results
 
 # **Rearch**
-###  1. [Initial Background Research]
-###  2. [Additional Background Research]
-###  3. [Domain Space]
-###  4. [Possible User Scenarios]
+#### 1. [Initial Background Research]
+#### 2. [Additional Background Research]
+####  3. [Domain Space]
+####  4. [Possible User Scenarios]
 [Initial Background Research]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Research#1-initial-background-research
 [Additional Background Research]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Research#2-additional-background-rearch
 [Domain Space]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Research#3-domain-space
