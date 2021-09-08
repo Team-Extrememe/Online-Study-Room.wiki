@@ -22,11 +22,16 @@
 [Proposal Appendix]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Proposal#2-proposal-apendix
 
 # **Prototype**
-## 1. Low Fidelity Prototype
-## 2. Medium Fidelity Prototype
-## 3. High Fidelity Prototype
-## 4. Showcase
-## 5. Reflection
+####  1. [Low Fidelity Prototype]
+####  2. [Medium Fidelity Prototype]
+####  3. [High Fidelity Prototype]
+####  4. [Showcase]
+####  5. [Reflection]
+[Low Fidelity Prototype]:
+[Medium Fidelity Prototype]:
+[High Fidelity Prototype]:
+[Showcase]:
+[Reflection]:
 
 # **Meetings and Stand-Ups**
 ## 1. Meeting Agenda
