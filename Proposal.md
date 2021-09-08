@@ -1,2 +1,2 @@
-# 1. Proposal
-# 2. Proposal Apendix
+1.# Proposal
+2.# Proposal Apendix
