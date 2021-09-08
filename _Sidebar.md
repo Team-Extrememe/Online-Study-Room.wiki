@@ -42,5 +42,5 @@
 [Meeting Agenda]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Meetings-and-Stand-Ups#1-meeting-agenda
 [Stand-Ups]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Meetings-and-Stand-Ups#2-stand-ups
 
-# **Team Contract**
+# [**Team Contract**]
 [**Team Contract**]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Team-Contract
