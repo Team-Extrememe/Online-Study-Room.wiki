@@ -2,7 +2,7 @@
 [**Introduction**]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Introduction
 
 # **Requiremtnt**
-###  [Interviews and Results]
+####  [Interviews and Results]
 [Interviews and Results]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Requirement#interviews-and-results
 
 # **Rearch**
@@ -16,8 +16,10 @@
 [Possible User Scenarios]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Research#4-possible-user-scenarios
 
 # **Proposal**
-## 1. Proposal
-## 2. Proposal Appendix
+####  1. [Proposal]
+####  2. [Proposal Appendix]
+[Proposal]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Proposal#1-proposal
+[Proposal Appendix]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Proposal#2-proposal-apendix
 
 # **Prototype**
 ## 1. Low Fidelity Prototype
