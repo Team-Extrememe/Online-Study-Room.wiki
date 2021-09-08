@@ -1,8 +1,9 @@
 # [**Introduction**]
 [**Introduction**]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Introduction
 
-# **Requiremtnt** [Interviews and Results]
-## [Interviews and Results]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Requirement#interviews-and-results
+# **Requiremtnt**
+## [Interviews and Results]
+[Interviews and Results]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Requirement#interviews-and-results
 
 # **Rearch**
 ## 1. Initial Background Research
