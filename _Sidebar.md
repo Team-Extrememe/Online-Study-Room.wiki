@@ -14,4 +14,12 @@
 ## 2. Proposal Appendix
 
 # **Prototype**
- 
+## 1. Low Fidelity Prototype
+## 2. Medium Fidelity Prototype
+## 3. High Fidelity Prototype
+## 4. Showcase
+## 5. Reflection
+
+# **Meetings and Stand-Ups**
+## 1. Meeting Agenda
+## 2. Stand-Ups
