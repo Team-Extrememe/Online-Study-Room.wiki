@@ -1,5 +1,4 @@
-# **Introduction** [introduction]
-[introduction]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Introduction
+# **Introduction** [introduction]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Introduction
 
 # **Requiremtnt**
 ## Interviews and Results
