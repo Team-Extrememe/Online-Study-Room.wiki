@@ -27,12 +27,14 @@
 ####  3. [High Fidelity Prototype]
 ####  4. [Showcase]
 ####  5. [Reflection]
-[Low Fidelity Prototype]:
-[Medium Fidelity Prototype]:
-[High Fidelity Prototype]:
-[Showcase]:
-[Reflection]:
+[Low Fidelity Prototype]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#1-low-fidelity-prototype
+[Medium Fidelity Prototype]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#2-medium-fidelity-prototype
+[High Fidelity Prototype]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#3-high-fidelity-prototype
+[Showcase]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#4-showcase
+[Reflection]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#5-reflection
 
 # **Meetings and Stand-Ups**
-## 1. Meeting Agenda
-## 2. Stand-Ups
+####  1. [Meeting Agenda]
+####  2. [Stand-Ups]
+[Meeting Agenda]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Meetings-and-Stand-Ups#1-meeting-agenda
+[Stand-Ups]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Meetings-and-Stand-Ups#2-stand-ups
