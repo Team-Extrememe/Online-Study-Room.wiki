@@ -2,15 +2,21 @@
 [**Introduction**]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Introduction
 
 
-# **Research**
+# **Background Research**
 #### 1. [Initial Background Research]
 #### 2. [Additional Background Research]
-#### 3. [Domain Space]
-#### 4. [Possible User Scenarios]
 [Initial Background Research]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Research#1-initial-background-research
 [Additional Background Research]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Research#2-additional-background-rearch
-[Domain Space]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Research#3-domain-space
-[Possible User Scenarios]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Research#4-possible-user-scenarios
+
+# **User Research**
+####  1. [Interviews and results]
+####  2. [Observations and results]
+####  3. [User scenarios]
+####  4. [User personas]
+[Interviews and results]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/User-Research#1-interviews-and-results
+[Observations and results]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/User-Research#2-observations-and-results
+[User scenarios]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/User-Research#3-user-scenarios
+[User personas]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/User-Research#4-user-personas
 
 # **Proposal**
 ####  1. [Proposal]
