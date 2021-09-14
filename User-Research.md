@@ -1,9 +1,12 @@
 # 1. Interviews and results
 # 2. Observations and results
 ###  Observation 1
-> Person: Male, IT, Artificial intelligence Tutorial, 1 hour ###
-> Location: The home 
-> Task: To Observe the user's activities during the online class
+> Person: Male, IT, Artificial intelligence Tutorial, 1 hour  
+
+> Location: The home   
+
+> Task: To Observe the user's activities during the online class  
+
 
 _Process：_
 At the beginning of the course, the student used his cell phone for about two minutes.
