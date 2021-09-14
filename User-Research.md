@@ -14,7 +14,7 @@ Discuss information unrelated to the course with your partner for about 1 minute
 After half an hour of the course, users kept using their phones for two minutes.  
 During the course of about 40 minutes, the user has a long period of time to view other information.  
   
-**_Interview：_**
+**_Interview：_**  
 **Do you think you have a good concentration for this class？（1 is very unfocused, 10 is very focused）Why？**  
 8. Because more than 80% of the content of this class has been absorbed.  
 **Do you think you are easily attracted to mobile phones?**  
@@ -32,7 +32,7 @@ Because there are problems we can help each other analyze and solve.
 **Why don't you ask Tutor?**  
 The reply is too slow, I need to send him an email, including on slack, and it will take a long time for them to reply.  
   
-**_Reflection_  **
+**_Reflection_  **  
 In fact, by observing, users are not particularly disturbed by other subjects such as phones throughout the course. On the whole, he is a relatively concentrated student. And through later interviews, the main reason for the student's partial inattention is that he already has mastered the content of the course. More importantly, the interaction between a tutor and offline students prevents online students from integrating. However, the user thinks communication with other students is very important. More communication after class is with classmates. Each student has different ideas, so he or she will be given a different inspiration.   
 The main purpose of this observation is to observe what people do, but the results are actually vague because the team is not sure what is important and what can be ignored. Ideally, the team would be able to make a second observation and provide a more detailed framework for guiding the issue.  
 
