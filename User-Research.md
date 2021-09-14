@@ -2,9 +2,7 @@
 # 2. Observations and results
 ###  Observation 1
 > Person: Male, IT, Artificial intelligence Tutorial, 1 hour  
-
 > Location: The home   
-
 > Task: To Observe the user's activities during the online class  
 
 
