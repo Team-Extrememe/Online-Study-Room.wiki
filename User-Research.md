@@ -6,7 +6,7 @@
 > Task: To Observe the user's activities during the online class  
 
 
-**_Process：_**
+**_Process：_**  
 At the beginning of the course, the student used his cell phone for about two minutes.  
 Ten minutes after the lesson, use the cell phone, less than one minute.  
 fourteen minutes later, the mobile phone receives push information from an APP and shares it with the partner.  
@@ -32,7 +32,7 @@ Because there are problems we can help each other analyze and solve.
 **Why don't you ask Tutor?**  
 The reply is too slow, I need to send him an email, including on slack, and it will take a long time for them to reply.  
   
-**_Reflection_  **  
+**_Reflection_**  
 In fact, by observing, users are not particularly disturbed by other subjects such as phones throughout the course. On the whole, he is a relatively concentrated student. And through later interviews, the main reason for the student's partial inattention is that he already has mastered the content of the course. More importantly, the interaction between a tutor and offline students prevents online students from integrating. However, the user thinks communication with other students is very important. More communication after class is with classmates. Each student has different ideas, so he or she will be given a different inspiration.   
 The main purpose of this observation is to observe what people do, but the results are actually vague because the team is not sure what is important and what can be ignored. Ideally, the team would be able to make a second observation and provide a more detailed framework for guiding the issue.  
 
