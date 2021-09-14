@@ -15,15 +15,15 @@ After half an hour of the course, users kept using their phones for two minutes.
 During the course of about 40 minutes, the user has a long period of time to view other information.  
   
 **_Interview：_**  
-**Do you think you have a good concentration for this class？（1 is very unfocused, 10 is very focused）Why？**  
+1. **Do you think you have a good concentration for this class？（1 is very unfocused, 10 is very focused）Why？**  
 8. Because more than 80% of the content of this class has been absorbed.  
-**Do you think you are easily attracted to mobile phones?**  
+2. **Do you think you are easily attracted to mobile phones?**  
 No. In fact, most of the time I use my phone is when Tutor answers offline student questions. As online students, it's hard to hear the offline student's question, and if Tutor doesn't repeat it, we can't get involved. Second, if Tutor is answering certain questions and I understand, I will choose to check other information. But if I still have questions, I'll listen intently.  
-**Do you communicate with other students in class?**  
+3. **Do you communicate with other students in class?**  
 Rarely, almost all, directly ask the tutor.  
-**Do you think you need to improve your concentration in class?**  
+4. **Do you think you need to improve your concentration in class?**  
 I don't think it is necessary. The tutor will provide the structure of this lesson before class. Through this structure, I can understand what I need to know in this lesson.  
-**Do you think communication with your classmates is important?**  
+5. **Do you think communication with your classmates is important?**  
 significant  
 **Before or during class?**  
 After class  
