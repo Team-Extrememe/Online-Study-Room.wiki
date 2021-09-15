@@ -34,5 +34,17 @@ The weakness of this paper is the single sample when the author conducted the qu
 
 This paper attracts me a lot because the author took the fringe users in the online learning environment into account. Compared with normal students under the same learning conditions, neurotic students not only gain the knowledge, but also receive psychological comfort. It may become a promising way of psychotherapy if students can develop online learning habits in this way.
 
+### Article 4
+_Ritanjali Panigrahi. 2017. Online Learning: Improving the Learning Outcomes. In Proceedings of the 2017 ACM SIGMIS Conference on Computers and People Research (SIGMIS-CPR '17). Association for Computing Machinery, New York, NY, USA, 203–204. DOI:https://doi.org/10.1145/3084381.3084434_
+
+**Abstract:** “The use of Technology to facilitate better learning and training is gaining momentum worldwide, reducing the temporal and spatial problems associated with traditional learning. Despite its several benefits, retaining students in online platforms is challenging. This paper discusses an integration of online learning with virtual communities and mobile platforms to foster student engagement for obtaining better learning outcomes in blended learning platforms as well as to understand the public sentiments regarding the pure online learning platforms and finding the factors to improve the learning outcome. The potential utility of the study is discussed in terms of the contribution to the theory and practice.”
+
+**Critique: **This paper argues about how virtual communities and mobile platforms impact students’ online learning outcomes. With the development of e-learning, people can have easy access to the educational resources with a low cost like MOOCs, but it also makes people less self-disciplined. The research purposes were to study the public reaction to MOOCs, the factors improving the online learning outcomes, and the role of virtual communities and mobile apps in blended learning platforms. The strength of this paper was that the author conducted both quantitative and qualitative methods to collect data, including using Python to crawl keywords from Twitter, focused groups, questionnaires and so on. Therefore, this research would integrate information from different aspects, and identify the issue correctly. 
+
+The weakness of this paper is the lack of research results. The author put forward the hypotheses and the tools would be used, but there are no further investigation outcomes. And several terms are not explained properly, like “formal & informal learning” (how do people distinguish these two?). Furthermore, if the results had not been analyzed, the author could provide the probes of the interview, questionnaire and survey to show the progress. These unsolved questions made this conference paper become less significant. 
+
+Overall, this paper is related to my research domain, and it mentioned the ‘blended learning’ style, which combined face-to-face learning and online learning. The importance of fostering students’ engagement would be in this order: pure online learning -> blended learning -> pure face-face learning. In my future research, I would like to conduct the programming methods to get statistics as well.
+
+
 
 # 2. Additional Background Research
