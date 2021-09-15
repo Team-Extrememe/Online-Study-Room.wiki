@@ -86,7 +86,7 @@ Strengths: front-end design and development, basic database management, UX desig
 Weakness: less experience with back-end programming.  
 Aspirations and Goals: he is looking forward to overcoming any difficulties that might occur during the team development process. By the end of the semester, he wishes he can gain more design experience and improve critical design thinking by contributing to building the prototype. Furthermore, he wants to use the leading experience at the end of this course to improve the level of communication skills, so he could do better in any coming group work in future career. He is also welcome to learn any new software or prototyping tools if needed.  
 
-Di Kang
+Di Kang  
 Strength: he is willing to take the time to learn some new tools or knowledge. Also, he is good at regulating emotions and analyzing problems. He can help the team leader to coordinate the team members.   
 Weakness: he is not good at drawing and can only provide limited support to the team in interface design, especially picture design.    
 Aspirations: Di Kang hopes to learn the whole process of designing a specific product from an initial idea through continuous iteration and evaluation through this teamwork.  He  hopes to participate actively in the design to improve his UI and UX design capabilities.  
