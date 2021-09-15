@@ -53,6 +53,8 @@ Participant G - （ Male， IT）
 > Do you mean many students? I don’t think I will use it. There are too many people, lack of privacy, and noisy discussions. But if I can choose the number of people independently, such as the number of groups, 2-5, I think it is a good choice.  
 
 
+***
+
 **Participant H - (Female Undergraduate Majoring in English Literature)**  
 
 > **Introduction:** We would like to find design opportunities in the online learning domain, especially for the students’ concentration problems. We need your experience to inspire us. All your information and answers will be confidential.  
