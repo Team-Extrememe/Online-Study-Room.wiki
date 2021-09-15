@@ -18,7 +18,7 @@
 
 > Analyze the information by affinity diagrams.  
 
-### First-round Interview Affinity Diagram  
+### Interview ONE Affinity Diagram  
 Miro link: https://miro.com/app/board/o9J_l0eglh8=/  
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/1631676157(1).png)  
@@ -27,7 +27,7 @@ Miro link: https://miro.com/app/board/o9J_l0eglh8=/
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/miro3.png)  
 
-**Interview Two Scripts  **  
+**Interview Two Scripts**   
 
 Participant G - （ Male， IT）
 
