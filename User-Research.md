@@ -4,7 +4,7 @@
 > Person: Male, IT, Artificial intelligence Tutorial, 1 hour  
 > Location: The home   
 > Task: To Observe the user's activities during the online class  
-<img src="https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/Observation.jpeg" height="300px">
+<img src="https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/Observation.jpeg" height="700px">
 
 **_Process：_**  
 At the beginning of the course, the student used his cell phone for about two minutes.  
