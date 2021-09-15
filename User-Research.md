@@ -104,17 +104,17 @@ Participant G - （ Male， IT）
 
 **Participant J - (Female, major in Information Technology)**  
 
-`**1. Can you briefly introduce your experience of online learning?**  `
-`I feel not good about online learning.  Compared with offline learning, online learning lacks learning and social environment.  Additionally, online learning changes some learning modes, especially practical and tutorial.  Not being able to discuss issues face to face will slow down the progress of some tasks.  `
+> **1. Can you briefly introduce your experience of online learning?**  
+> I feel not good about online learning.  Compared with offline learning, online learning lacks learning and social environment.  Additionally, online learning changes some learning modes, especially practical and tutorial.  Not being able to discuss issues face to face will slow down the progress of some tasks.  
 
-`**2. Do you have problems with concentration in online learning?**  `
-`Yes.  The problems with concentration have less impact during class because I may be distracted in class.  However, self-study at home is not as effective as the library, and it is difficult to keep the state of learning.  This is because as I see others learning in the library will give me a feeling of urging myself.  `
+> **2. Do you have problems with concentration in online learning?**  
+> Yes.  The problems with concentration have less impact during class because I may be distracted in class.  However, self-study at home is not as effective as the library, and it is difficult to keep the state of learning.  This is because as I see others learning in the library will give me a feeling of urging myself.  
 
-`**3. Do you have any feasible solution or ideas for the problem?**  `
-`During the preparation for the exam, I will uninstall some social media apps and use some tools such as Forest to help me concentrate on the study.  `
+> **3. Do you have any feasible solution or ideas for the problem?**  
+> During the preparation for the exam, I will uninstall some social media apps and use some tools such as Forest to help me concentrate on the study.  
 
-`**4. What are the main factors that will distract you from studying? **  `
-`Sometimes, homework or some learning content is too difficult to solve and makes me feel evasive.  In addition, playing with my smartphone will relax me.  Hence, I often choose to play with my mobile phone.  `
+> **4. What are the main factors that will distract you from studying? **  
+> Sometimes, homework or some learning content is too difficult to solve and makes me feel evasive.  In addition, playing with my smartphone will relax me.  Hence, I often choose to play with my mobile phone.  
 
 
 **Participant K - ( Male, landscape design, melbourne university)**  
