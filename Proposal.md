@@ -1,9 +1,9 @@
 # 1. Proposal  
-## **Introduction**  
+**Introduction**  
   
 With the outbreak of Covid-19, e-learning has become the mainstream of education mode, and its advantages and disadvantages have also become clear to the stakeholders. Given the information from peer-reviewed papers and individual interviews, students were having difficulties concentrating when doing online study at home both during the classes and after the classes. Hence, the purpose of this project is to help students to focus on study during the online learning period, and bring better learning efficiency by using our proposed solution. By the end of the semester, we hope to develop deeper understanding about all aspects of social and mobile computing and obtain more knowledge on the ways to iterate and develop each level of fidelity prototypes.  
   
-## **Domain/Problem Space**
+**Domain/Problem Space**
   
 The domain where our team will focus is online self-directed learning. The specific problem that our team will explore is how to keep students concentrated when studying online. 
 
@@ -13,7 +13,7 @@ Based on our literature review, our team believes that there are two main ways t
 
 Then, our team conducted two-rounds’ interviews with the students who had online learning experience to dig the problem deeper. (The interview results could be found at the appendix page.) Our interviews indicate that most of the interviewees thought that they could significantly improve their attention if other students could accompany them to study. In addition, most of them expressed interest in the online self-study room that supports multiple people to study together, although they had not heard of similar applications before. Some interviewers expressed concerns about the excessive number of people joining in one self-study room. They hoped to have the ability to limit the number of people to keep them relaxed in the learning process. More details will be introduced in the next section.
 
-## **Design Opportunity / Concept / Justification**
+**Design Opportunity / Concept / Justification**
   
 Our concept ‘Online Study Room’ is based on both literature reviews and two rounds’ interviews. In the literature review, we explored several factors impacting online learning outcomes, including learning environment, visualization tools, virtual communities, gamification and so on. In Laura Benvenuti, Els Rogier and Gerrit C. van der Veer’s work, they proved the importance of the online learning environment in remote academic education by creating a ‘Webculture’ course. (Benvenuti, Rogier, C. van der Veer, 2012) And in Ernesto Pacheco-Velazquez’s paper, he illustrated how gamification helped students develop self-directed learning habits. (Pacheco-Velazquez, 2020) In our first-round interviews, we summarized four themes that would influence students online learning outcome, including  
 
@@ -37,26 +37,26 @@ Based on these information, we proposed our concept ‘Online Study Room’, whi
 
 Our target audience are all Australian external students who have a limited attention span, and would like to improve their learning efficiency by studying with other people in a quiet environment.  
 
-###  **Social & mobile theory**  
+**Social & mobile theory**  
 
 Students live in different regions and even in different countries, but when they meet together in a virtual classroom, an environment that promotes cooperation and knowledge sharing will emerge (Lisl Zach, & Denise E. Agosto, 2009). When students know that their activities are valued by others, such as teachers and group members, they will be more motivated to participate in learning activities (Michael.B et.al.,2013). Therefore, collective experience may generate a complete motivation that prompts them to pay more attention to learning activities. In the case of collectiveness, learning partners are an important source of feedback (Michael.B et.al.,2013).  
 
 The use of mobile technology in education can motivate young people to learn and encourage independent and cooperative learning experiences (J. Attewell, 2005). Some users pointed out, “This is a great opportunity to learn and help others.” At the same time, the article also concludes that mobile learning helps learners stay focused for a longer period of time. Research observations show that when it is usually difficult to concentrate for 15 minutes, testers will concentrate for up to 2 hours when they use the mobile device to study (J. Attewell, 2005). But it is undeniable that there are disadvantages to using mobile learning. As Chen et.al (2012) proposed, learning is not simply achieved through tools. Excessive addiction to mobile phone social software will lead to the opposite result, and we should consider this aspect in the subsequent design.  
 
-### **Review Existing System**  
+**Review Existing System**  
 
 There are many applications on the market focusing on improving students’ attention. We refer to these designs that inspired us.  
 
-#### **Forest**  
+**Forest**  
 The core of this application is the relationship between the phone and time. Forest has two focus modes, one is deep focus, which is also the classic mode of forest. After turning on this mode, mobile phones cannot be used. The other is the working mode, the user can set the mode to use other applications after the mode is turned on. The advantage of this software is that there is an incentive system in the system. Gold coins can be rewarded for completing focused tasks, and the coins can also be exchanged for real trees, planting saplings in the real world, and contributing to public welfare and environmental protection. Secondly, the timing of the software is by minutes. As one of the users, I think the hourly setting is easier to give myself a hint of potential rest when using it. Incentive system and time setting could be used as reference points for our subsequent design. However, the software does not provide too many social functions.  
 #### **UQ Study Bubbles**  
 UQ Study Bubbles is a community-led project launched by UQ, to provide external students who are affected by travel restrictions to meet with other students and support each other from the same area (UQ life, n.d.). The software provides bubbles in different regions, and users can add them freely. Through this platform, users can communicate with each other, make new friends, and obtain sufficient information and resources at the same time. However, it seems that due to insufficient publicity, there is little communication information on the platform page. In short, We can refer to whether to add classified study rooms for users in the furdesign, for example, students of the same course will be in the same study room.  
 
-### **Multiple concepts——Online class assistant**  
+**Multiple concepts——Online class assistant**  
 
 Our team is also exploring other ideas. Our initial idea ‘the online class assistant’ is to help students strictly control their mobile phones during the online class process, while using eye tracking technology to achieve the purpose of improving attention. The more detailed function is that the user needs to scan the QR code before the course starts, and the QR code will lock part of the user's mobile phone program for the entire course time through some settings by this application. Secondly, during class, the eye-tracking technology will send out signals based on whether the user's line of sight is focused on the screen. However, because this idea is too strict to control users, it will probably result in user resistance. Secondly, based on the current research level of the team, eye tracking technology is difficult to realize, so in the group discussion, our team abandoned this idea.  
 
-## **Plan of Work**  
+**Plan of Work**  
 
 1. Initial Requirements & Design (Week 7 & Week 8)  
 * Do more research on initial system requirements to support the major feature of team ideas  
@@ -79,7 +79,7 @@ Our team is also exploring other ideas. Our initial idea ‘the online class ass
 * Modify the Hi-Fi prototype and create final version prototype  
 * Prepare the final presentation according to the final prototype.  
 
-## **Team**  
+**Team**  
 
 Runxing Li is in his last year of software design, and it is his first time taking a course as a leader.   
 Strengths: front-end design and development, basic database management, UX design, and user testing  
@@ -108,6 +108,31 @@ Aspirations: she wants to learn about the ideation, design, and implementation p
 Yuchen Liu  
 Strength: she is the one with imagination and strong execution ability. Whenever Yuchen has any new idea, she will immediately verify the credibility of this idea. Can help the team build more new ideas. Besides, her strong logical thinking ability can help a product build a complete closed loop.  
 Weakness: recently, due to internship reasons, she cannot reasonably balance study and work. Sometimes she finishes the assigned team work late at night, so that teammates cannot match the same time to study together.  
-Aspirations: Yuchen hopes to learn how to become a qualified product manager through a project. With the goal of becoming a PM, she wants to know what capabilities a product manager needs and what does the product manager need to do in each project.   
+Aspirations: Yuchen hopes to learn how to become a qualified product manager through a project. With the goal of becoming a PM, she wants to know what capabilities a product manager needs and what does the product manager need to do in each project.  
+
+**References**  
+
+Attewell, J. (2005). Mobile technologies and learning [Ebook]. e Learning and Skills Development Agency. Retrieved 2 September 2021, from https://www.lsda.org.uk/files/pdf/041923RS.pdf.   
+
+Baker, M., Andriessen, J., & Järvelä, S. (Eds.). (2013). Affective learning together : Social and emotional dimensions of collaborative learning. ProQuest Ebook Central https://ebookcentral-proquest-com.ezproxy.library.uq.edu.au  
+
+Benvenuti, L., Rogier, E., &  C. van der Veer, G. (2012). E-learning in a distance
+learning curriculum: a workplace approach. In Proceedings of the 30th European
+Conference on Cognitive Ergonomics (ECCE '12) (pp. 185-188). New York, USA: Association for Computing Machinery. doi:https://doi.org/10.1145/2448136.2448177  
+
+Chen, I-Jung; Chang, Chi-Cheng; Yen, Jung-Chuan. (2012). Effects of presentation mode on mobile language learning : a performance efficiency perspective. Australasian Journal of Educational Technology, 28(1), 122–137. https://doi.org/10.14742/ajet.887   
+
+Female freelancer sitting at table and working on laptop [Image] (March 2021). Retrieved from https://www.pexels.com/photo/female-freelancer-sitting-at-table-and-working-on-laptop-7147695/  
+
+Gillian, M. B., & Ian, B. (2016). DISTANCE LEARNING Student transition from face-to-face to distance learning. ACM Inroads, 7(1), 24–25. doi:10.1145/2875439  
+
+​​Lisl Zach, & Denise E. Agosto. (2009). Using the Online Learning Environment to Develop Real-Life Collaboration and Knowledge-Sharing Skills: A Theoretical Discussion and Framework for Online Course Design. Journal of Online Learning and Teaching, 5(4), 590.  
+
+Pacheco-Velazquez, Ernesto. (2020). Using Gamification to Develop Self-Directed Learning. In Proceedings of the 2020 International Conference on Education Development and Studies (ICEDS 2020) (pp.1-5). New York, USA: Association for Computing Machinery.  
+doi:https://doi.org/10.1145/3392305.3396899
+
+UQ life. (n.d). studybubbles. Retrieved from the University of Queensland: https://life.uq.edu.au/studybubbles.   
+
+Xiaobing, Z., Bo, Z., Qubo, Y., Silan, Z., Zhihua, H., & Luyun, C. (2020). The Integrated Model of Online and Offline Education and Training of Student Activists. Paper presented at the Proceedings of the 2020 International Conference on Cyberspace Innovation of Advanced Technologies,Guangzhou,China.doi:https://doi-org.ezproxy.library.uq.edu.au/10.1145/3444370.3444628  
 
 # 2. Proposal Apendix
