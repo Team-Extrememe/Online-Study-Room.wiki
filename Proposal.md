@@ -1,4 +1,5 @@
 # 1. Proposal  
+
 **Introduction**  
   
 With the outbreak of Covid-19, e-learning has become the mainstream of education mode, and its advantages and disadvantages have also become clear to the stakeholders. Given the information from peer-reviewed papers and individual interviews, students were having difficulties concentrating when doing online study at home both during the classes and after the classes. Hence, the purpose of this project is to help students to focus on study during the online learning period, and bring better learning efficiency by using our proposed solution. By the end of the semester, we hope to develop deeper understanding about all aspects of social and mobile computing and obtain more knowledge on the ways to iterate and develop each level of fidelity prototypes.  
