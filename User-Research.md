@@ -81,6 +81,8 @@ Participant G - （ Male， IT）
 > A: No, I haven’t. I need all the entertainment and chat and social media apps on my mobile phone to be locked during study time.  
 
 
+***
+
 **Participant I  -（Male, interaction design）**
 
 > **What difficulties have you encountered in e-learning?**  
@@ -99,6 +101,8 @@ Participant G - （ Male， IT）
 > I think I'll consider it, but I may play with my mobile phone or browse irrelevant web pages in the process of learning, which may reduce my learning efficiency. If the software mentioned above can prevent me from doing things other than concentrating on my study, I think I will be interested.
 
 
+***
+
 **Participant J - (Female, Major in Information Technology)**  
 
 > **1. Can you briefly introduce your experience of online learning?**  
@@ -113,6 +117,8 @@ Participant G - （ Male， IT）
 > **4. What are the main factors that will distract you from studying?**  
 > Sometimes, homework or some learning content is too difficult to solve and makes me feel evasive.  In addition, playing with my smartphone will relax me.  Hence, I often choose to play with my mobile phone.  
 
+
+***
 
 **Participant K - ( Male, landscape design, Melbourne University)**  
 
@@ -134,6 +140,8 @@ Participant G - （ Male， IT）
 > **Q6: If you make such as software so that you can learn together, what functions do you want it to have?**  
 > I hope to have a video function so that we can see each other. We can learn together and supervise each other.  
 
+
+***
 
 **Participant L: Male, Bachelor of Software Engineering**  
 
