@@ -240,3 +240,4 @@ When she searched for how to effectively supervise students’ self-study on the
 
 # 4. User personas
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/persona3)
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/persona2)
