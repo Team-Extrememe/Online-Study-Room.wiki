@@ -36,6 +36,33 @@ The reply is too slow, I need to send him an email, including on slack, and it w
 In fact, by observing, users are not particularly disturbed by other subjects such as phones throughout the course. On the whole, he is a relatively concentrated student. And through later interviews, the main reason for the student's partial inattention is that he already has mastered the content of the course. More importantly, the interaction between a tutor and offline students prevents online students from integrating. However, the user thinks communication with other students is very important. More communication after class is with classmates. Each student has different ideas, so he or she will be given a different inspiration.   
 The main purpose of this observation is to observe what people do, but the results are actually vague because the team is not sure what is important and what can be ignored. Ideally, the team would be able to make a second observation and provide a more detailed framework for guiding the issue.  
 
+###  Observation 2
+> Person: Male, IT, 12pm Studio  
+> Location: Home 
+
+**_Interview：_**  
+1. **Do you think you learned a lot from this class and why if not?**  
+Some, but not a lot. I think it’s because some of the contents are boring and It’s quite easy to understand and it didn’t get me to concentrate on it.
+2. **Do you normally use your phone multiple times during a class?**  
+I would say sometimes that I use my phone to see if there’s any new message from my friends or classmates.
+3. **Do you turn on your phone to retrieve other information besides looking to see if there’s any new message from people?**  
+Yes, it happens when the class content is not quite interesting for me to keep my attention on, and I will turn on my phone for reading a little bit of light novels.
+4. **Do you think your concentration is losing while the time is passing in the class?**  
+I think while time is passing, my concentration is actually losing because my self-control skill is not quite good, so I really want to do something else when the class comes to the end.
+5. **Did you participate in any of the class discussions? If not, why didn’t you participate in it?**  
+No, participating in the class discussion is not compulsory so I normally just listen to what they discussed and take notes for some key concepts.
+6. **Do you think turning on your camera and mic could force you to participate into the discussion section?**  
+Turning my mic and camera could definitely force me into the discussion since everybody could see you so you really can’t take any silly actions right in front of the camera.
+
+**_Key facts_**:
+* Focused on study at the start of the class
+* Read light novels during the class break
+* Not really participated into the class discussion
+* Didn’t focus when others were discussing contents
+* Did not turn on the camera during the class
+* Played games when there were a long period of discussion happening
+* Did take notes for the core contents and information during the class
+* Did look at the phone for a few times to see if there are any messages
 
 # 3. User scenarios
 _**scenario 1**_  
