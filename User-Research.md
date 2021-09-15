@@ -27,7 +27,7 @@ Miro link: https://miro.com/app/board/o9J_l0eglh8=/
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/miro3.png)  
 
-**Interview Two Scripts**   
+### **Interview Two Scripts**   
 
 Participant G - （ Male， IT）
 
