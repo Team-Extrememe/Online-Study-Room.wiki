@@ -82,7 +82,8 @@ Our team is also exploring other ideas. Our initial idea ‘the online class ass
 
 **Team**  
 
-Runxing Li is in his last year of software design, and it is his first time taking a course as a leader.   
+Runxing Li  
+He is in his last year of software design, and it is his first time taking a course as a leader.   
 Strengths: front-end design and development, basic database management, UX design, and user testing  
 Weakness: less experience with back-end programming.  
 Aspirations and Goals: he is looking forward to overcoming any difficulties that might occur during the team development process. By the end of the semester, he wishes he can gain more design experience and improve critical design thinking by contributing to building the prototype. Furthermore, he wants to use the leading experience at the end of this course to improve the level of communication skills, so he could do better in any coming group work in future career. He is also welcome to learn any new software or prototyping tools if needed.  
@@ -92,16 +93,19 @@ Strength: he is willing to take the time to learn some new tools or knowledge. A
 Weakness: he is not good at drawing and can only provide limited support to the team in interface design, especially picture design.    
 Aspirations: Di Kang hopes to learn the whole process of designing a specific product from an initial idea through continuous iteration and evaluation through this teamwork.  He  hopes to participate actively in the design to improve his UI and UX design capabilities.  
 
-Yiwei Zhao is a second year Interaction Design student.   
-Strength: being a team leader in multiple courses like DECO7180, DECO7110, DECO7381, she is good at organization. She does well in graphic design, and conducting user tests.   
+Yiwei Zhao  
+She is a second-year Interaction Design student.   
+Strength: being a team leader in multiple courses like DECO7180, DECO7110, DECO7381, she is good at organization. She does well in graphic design and conducting user tests.   
 Weakness: her programming level is limited, especially for the backend part. And her analyzing skills should also be improved, which is the reason that she is responsible for documentation this semester.   
 Aspirations: through working on this project, she would like to experience the process of research, ideation, design and implementation, and it will be better if the project could be added into the portfolio for future employment.  
 
-Fangjie Zhu is a second year postgraduate majoring in Information Technology. He is the leader of the research part in the project.   
+Fangjie Zhu  
+He is a second-year postgraduate majoring in Information Technology. He is the leader of the research part in the project.   
 Strength: he is good at reviewing literature to support the team's ideas. In addition, he is familiar with the front end and most mainstream programming languages during the two-year study period, so he can contribute a lot in the programming part if necessary. Weakness: he has some shortcomings in interactive design and creativity.   
 Aspirations: he hopes to improve his design ability. Therefore, he will try to design the user interface with the help of other members in this project.  
 
-Xueli Bai is pursuing an interaction design master's degree at The University of Queensland.  
+Xueli Bai  
+She is pursuing an interaction design master's degree at The University of Queensland.  
 Strength: She is a huge fan of drawing, and also a person who is open to new experiences and has the bravery to take risks and produce new works of art. Her undergraduate studies in design are also relevant.  
 Weakness: she appears to be more skilled in design than programming.  
 Aspirations: she wants to learn about the ideation, design, and implementation processes by working on this project.
