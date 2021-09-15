@@ -16,8 +16,9 @@
 > 8. To help future online learning students be more engaged and self-disciplined, what kind of suggestions will you provide?  
 > (Any follow-up questions)   
 
-> Analyze the information by affinity diagrams. 
- First-round Interview Affinity Diagram  
+> Analyze the information by affinity diagrams.  
+
+### First-round Interview Affinity Diagram  
 Miro link: https://miro.com/app/board/o9J_l0eglh8=/  
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/1631676157(1).png)  
