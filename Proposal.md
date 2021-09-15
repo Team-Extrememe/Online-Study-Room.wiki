@@ -142,4 +142,6 @@ Miro link: https://miro.com/app/board/o9J_l0eglh8=/
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/1631676157(1).png)  
 
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/miro2.png)  
+
 
