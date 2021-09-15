@@ -136,4 +136,10 @@ UQ life. (n.d). studybubbles. Retrieved from the University of Queensland: https
 
 Xiaobing, Z., Bo, Z., Qubo, Y., Silan, Z., Zhihua, H., & Luyun, C. (2020). The Integrated Model of Online and Offline Education and Training of Student Activists. Paper presented at the Proceedings of the 2020 International Conference on Cyberspace Innovation of Advanced Technologies,Guangzhou,China.doi:https://doi-org.ezproxy.library.uq.edu.au/10.1145/3444370.3444628  
 
-# 2. Proposal Apendix
+# 2. Proposal Apendix  
+**Appendix A** -  First-round Interview Affinity Diagram  
+Miro link: https://miro.com/app/board/o9J_l0eglh8=/  
+
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/1631676157(1).png)  
+
+
