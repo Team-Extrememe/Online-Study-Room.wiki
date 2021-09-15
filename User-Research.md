@@ -17,6 +17,147 @@
 > (Any follow-up questions)   
 
 > Analyze the information by affinity diagrams. 
+ First-round Interview Affinity Diagram  
+Miro link: https://miro.com/app/board/o9J_l0eglh8=/  
+
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/1631676157(1).png)  
+
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/miro2.png)  
+
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/miro3.png)  
+
+**Appendix B** - Second-round Interview scripts  
+
+Participant G - （ Male， IT）
+
+1. **What difficulties do you have in taking online classes?**
+
+a. Sometimes the teacher's accent is not easy to understand, the class is not interactive, and the lack of concentration
+
+2. **Do you think you study effectively by yourself or with your teammates, especially online learning?**
+
+a. Depends on teammates. But if my teammates are reliable, I prefer to study together. 
+
+3. **What software do you usually use when communicating with your teammates？**
+
+a. Zoom，QQ，Wechat
+
+4. **Have you used other similar software for co-learning with group members?**
+
+a. Never tried.
+
+5. **So why do you use all three? What attracted you to them？**
+
+a. Usage habit. I find it very convenient for daily use. We will use wechat to chat, and then use QQ to share files. Finally, Zoom is needed to share the screen in real time. None of these can be done with one software.
+
+6. **What changes do you think should be made in class that will increase your concentration?**
+
+a. It may be that students need to force the camera to turn on, so that it feels like it will effectively improve concentration.
+
+7. **Would you use that kind of software if you could study with a lot of people in the same class?**
+
+a. Do you mean many students? I don’t think I will use it. There are too many people, lack of privacy, and noisy discussions. But if I can choose the number of people independently, such as the number of groups, 2-5, I think it is a good choice.  
+
+**Participant H Female Undergraduate Majoring in English Literature**  
+
+**Introduction:** We would like to find design opportunities in the online learning domain, especially for the students’ concentration problem. We need your experience to inspire us. All your information and answers will be confidential.  
+
+**Q: Can you briefly introduce your experience of online learning?**  
+A: Because of covid-19, I had to take online classes at home until my college allowed students to go back. I was studying at home for more than two months last year.  
+
+**Q: We want to focus on the attention problem when taking online classes. How is your attention during online class? Or how long can you concentrate on it?**  
+A: Laziness is human nature. Online classes lack a sense of atmosphere compared with offline classes, and this learning atmosphere will improve the concentration of class attention. The angle of the camera is very limited, so if students do not have very strict self-discipline, his/her mind will unconsciously wander. For me, I will play with my mobile phone, eat, chat and so on. Generally, it is difficult to concentrate in the last half hour of a two-hour class.  
+
+**Q: What factors distract you? Are you affected by these frequently?**  
+A: I will be distracted when the speaker's teaching content and methods are not attractive to me. If the class content is boring, even some people doing stretches will attract my attention. Another point is the noise. These sounds may come from tractors, motorcycles galloping on the road, students wiping their noses, etc. I suffer from these problems from time to time.  
+
+**Q: Are you less likely to focus on your learning when you are online? What do you think are the reasons behind it?**  
+A: 100%. I think one of the reasons is self-control. The second reason is the noise and visual environment, such as when turning on the camera is not compulsory. The third reason lies in the learning content. The fourth reason is the teaching method used by teachers.  
+
+**Q: When you realize that you are wandering, what methods do you take to concentrate on the learning stuff?**  
+A: I don’t like to force myself. Let it be.  
+
+**Q: Now let’s talk about the situation after class. What factors will affect your attention when you study independently in your spare time?**  
+A: I will be influenced by the learning atmosphere. I will push myself to study if other people are studying, like in the library. I will also be affected by the difficulty of learning. If I find the content is difficult to understand, I will lose confidence. And I will be influenced by my mobile phone.  
+
+**Q: Have you ever used any software to help you? What kind of function do you need most?**  
+A: No, I haven’t. I need all the entertainment and chat and social media apps on my mobile phone to be locked during study time.  
+
+**Participant I  -（Male, interaction design）**
+
+**What difficulties have you encountered in e-learning?**
+It is difficult for me to concentrate in the process of e-learning, resulting in low learning efficiency. In addition, I think the difficulty of the courses is another factor. If the course is too difficult, I may be distracted or browse other irrelevant web pages.
+
+**How did you solve this difficulty?**
+I will go to places that make it easier for me to focus, such as cafes or libraries if I can not concentrate. I will spend much time previewing the lectures and tutorials in libraries.
+
+**Why can this solution help you solve the difficulty?**
+Because in these places, there are many people who are specialized in learning. With the influence of them, I can also concentrate on learning. And if I am more familiar with the contents of lectures, I might not feel difficult about the courses.
+
+**What software have you used that can give you a similar feeling?**
+Not yet. In my opinion, there may be some live broadcast of learning on some Internet platform, but I think watching live broadcasts can not provide me with a good learning atmosphere.
+
+**If there is an online self-study room, you and others need to turn on the camera to supervise each other's study, would you be willing to use such a self-study room?**
+I think I'll consider it, but I may play with my mobile phone or browse irrelevant web pages in the process of learning, which may reduce my learning efficiency. If the software mentioned above can prevent me from doing things other than concentrating on my study, I think I will be interested.
+
+
+**Participant J - (Female, major in Information Technology)**  
+
+**1. Can you briefly introduce your experience of online learning?**  
+I feel not good about online learning.  Compared with offline learning, online learning lacks learning and social environment.  Additionally, online learning changes some learning modes, especially practical and tutorial.  Not being able to discuss issues face to face will slow down the progress of some tasks.  
+
+**2. Do you have problems with concentration in online learning?**  
+Yes.  The problems with concentration have less impact during class because I may be distracted in class.  However, self-study at home is not as effective as the library, and it is difficult to keep the state of learning.  This is because as I see others learning in the library will give me a feeling of urging myself.  
+
+**3. Do you have any feasible solution or ideas for the problem?**  
+During the preparation for the exam, I will uninstall some social media apps and use some tools such as Forest to help me concentrate on the study.  
+
+**4. What are the main factors that will distract you from studying? **  
+Sometimes, homework or some learning content is too difficult to solve and makes me feel evasive.  In addition, playing with my smartphone will relax me.  Hence, I often choose to play with my mobile phone.  
+
+
+**Participant K - ( Male, landscape design, melbourne university)**  
+
+**Question 1: Can I say if someone online can supervise you, the situation may be improved?**  
+Answer: You are right. If the teacher forces me to turn on the camera, or someone keeps reminding me, I think I will not be so easily distracted.  
+
+**Question 2: I see, maybe you need a virtual robot that can monitor you on the screen and remind you.**
+Answer: Yes... It would be great to be able to do this.  
+
+**Question 3: So if there is an online learning aid software, what function do you hope to have?**  
+Answer: I hope I can study with my friends and supervise each other.  
+
+**Question 4: Sounds great. Why do you want to learn online with your friends?**  
+Answer: I am now in China and my friends are in Australia. I haven't seen them for a long time, and I miss the time I studied with them. . And I feel more efficient when we study together.  
+
+**Question 5: It is indeed a good idea to study together. You can also get their response faster.**  
+Answer: Yes, this is very important to me. And when studying together, friends can also supervise me, so that I am not so easily distracted.  
+
+**Question 6: If you make such a software so that you can learn together, what functions do you want it to have?**  
+Answer: I hope to have a video function so that we can see each other. We can learn together and supervise each other.  
+
+
+**Participant L: Male, Bachelor of Software Engineering **
+
+**Q1: Are you studying online or on campus and what made you pick this mode?**
+
+I’m studying online these days and the reason for that is going back a year ago, the campus was closed due to QLD COVID-19 restriction. Therefore, the school recommended students stay at home for safety and study online for the program. Even now, the school also asks students to stay at home based on the QLD government’s announcement.
+
+**Q2: What do you think of the quality of studying online and are there any difficulties you encounter when you’re studying online?**
+
+I think the quality is fine since I can learn new content but offline should be better. One of the difficulties I encountered during the period of online study was that I could only see the tutor talking and couldn’t have the students participating in the class. Therefore, I don’t feel like we’re a class and people can’t discuss contents right at the time and so the quality is not as good as offline learning. Also, they're often some students who forget to mute themselves and disrupt the class while the others are learning. These kinds of issues increase the difficulty for us to concentrate on learning new content.
+
+**Q3: What kind of software or platform do you use for learning?**
+
+I normally use Zoom, Teams, discord, and slack since all of these are the formal tools for UQ teaching staff to use.
+
+**Q4: What suggestions do you have in your mind to solve the issues you mentioned before?**
+
+I think the solution right now that could solve the concentration issue is to mute all the students during teaching and ask the students to turn on their camera and mic to participate in the activities.
+
+**Q5: Do you think that you could concentrate on the learning and increase your learning quality after solving those issues?**
+
+Yes, after solving all those issues, I can focus on learning new course contents and not be disrupted by others. Hence, the students could participate in the class and the quality should increase as well.
 
 # 2. Observations and results
 ###  Observation 1
