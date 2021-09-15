@@ -5,7 +5,7 @@
 # **Background Research**
 #### 1. [Initial Background Research]
 #### 2. [Additional Background Research]
-[Initial Background Research]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Research#1-initial-background-research
+[Initial Background Research]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Background-Research#1-initial-background-research
 [Additional Background Research]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Research#2-additional-background-rearch
 
 # **User Research**
