@@ -1,4 +1,23 @@
 # 1. Interviews and results
+### Interview One Protocol   
+**Domain:** Online Study  
+**Solution:**UQ E-learning Assistant  
+**Interview Steps:**
+1. Introduce our idea and ask for permission
+2. Start recording
+3. Protocols (only for online learning） 
+1. How long have you been studying online? Why?
+2. What’s the difference between e-learning and face-to-face learning? 
+3. Which study mode do you prefer? Why do you think e-learning / offline teaching is better?
+4. In the process of online learning, do you encounter any difficulties? Share one of your experiences that you meet the difficulties and impacts your learning enthusiasm. 
+5. If this kind of case happens again, what will you do to keep motivated to study?
+6. Have you used any tools to help you study better? What kind of functions do these tools provide?
+7. What are the advantages and disadvantages of these tools? If you are the designer, what function do you like to add?
+8. To help future online learning students be more engaged and self-disciplined, what kind of suggestions will you provide?
+(Any follow-up questions)
+
+4. Analyze the information by affinity diagrams
+
 # 2. Observations and results
 ###  Observation 1
 > Person: Male, IT, Artificial intelligence Tutorial, 1 hour  
