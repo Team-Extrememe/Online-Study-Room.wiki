@@ -1,7 +1,7 @@
 # 1. Initial Background Research
 
-# Yiwei Zhao Literature Review
-## Article 1
+## Yiwei Zhao Literature Review
+### Article 1
 _Laura Benvenuti, Els Rogier, and Gerrit C. van der Veer. 2012. E-learning in a distance learning curriculum: a workplace approach. In Proceedings of the 30th European Conference on Cognitive Ergonomics (ECCE '12). Association for Computing Machinery, New York, NY, USA, 185–188. DOI:https://doi.org/10.1145/2448136.2448177_
 
 **Abstract:** “Motivation – Tools that should support academic distance learning often support mainly distance teaching. In our vision, this is not compatible with the academic ambitions of university curricula. We propose an alternative approach. Research approach – We share our observations from practice. Findings/Design – We developed an environment for academic distance learning to allow adult students to experience research. Research limitations/Implications – The setting, the Dutch University for Distance Learning, only allows action research. Originality/Value – The researchers have experimented with online environments where they can perform research in the presence of their students. Take away message – For distance learners too, academic education and research should go hand in hand. Online learning environments should be designed to support that.”
