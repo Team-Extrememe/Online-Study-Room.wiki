@@ -17,8 +17,6 @@ Platform: Zoom
 Number of interviewees: 8
 Estimated time: 20 minutes per person
 
-**Agenda**: Brief introduction about ‘Online Study Room’ -> Ask for personal information (gender, age, education background, major) -> Ask for consent -> Start recording -> Give participants tasks -> Observe participants’ actions and look for errors -> Ask questions about the issues -> Analyze transcripts
-
 **Tasklist** (do not provide too much instruction to participants):
 1.	Follow the rabbit to read the guide.
 2.	Log in and check my profile (users should finish these tasks: add ACM Library to the white list, move Github from the white list, check app white list, preview rabbit with hats, and go back to the main page)
