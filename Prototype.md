@@ -8,7 +8,7 @@ Link: https://invis.io/J911OXZU368C
 In this semester, we have conducted a low fidelity prototype and with a number of results from the interviewees. We skipped conducting a mid-fidelity prototype due to the team does not have enough time to make a high-level fidelity prototype and coding after if we made a mid-level fidelity prototype. Due to our low-fidelity prototype evaluation results, this prototype was created with more functionality in mind and with more UI changes.
 In this high-fidelity prototype, a reward system will be included due to people want to have some extra motivation during study alone or with their peers. The camera function will have a slight change to it due to people don’t want to turn on their camera when they meet new random people. There will be two different types of room for people to pick and one is private, the other one is public. The private room is for people who want to study with their friends and can invite them into the room. The public room is for people who can study with any people in the world and this room is also allowed to invite people. A task function will be added to let people remember what they need to do in the study room for the day.
 
-![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high fidelity screenshot.JPG)  
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_fidelity_screenshot.JPG)  
 
 Evaluation:
 
