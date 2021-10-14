@@ -10,7 +10,7 @@ In this high-fidelity prototype, a reward system will be included due to people 
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_fidelity_screenshot.JPG)  
 
-Evaluation:
+***Evaluation***:
 
 Test method: interview, design walkthrough
 Platform: Zoom
