@@ -12,9 +12,9 @@ In this high-fidelity prototype, a reward system will be included due to people 
 
 ## Evaluation:
 
-Test method: interview, design walkthrough
-Platform: Zoom
-Number of interviewees: 8
+Test method: interview, design walkthrough\
+Platform: Zoom\
+Number of interviewees: 8\
 Estimated time: 20 minutes per person
 
 **Tasklist** (do not provide too much instruction to participants):
