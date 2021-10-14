@@ -10,16 +10,16 @@ In this high-fidelity prototype, a reward system will be included due to people 
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_fidelity_screenshot.JPG)  
 
-***Evaluation***:
+## Evaluation:
 
 Test method: interview, design walkthrough
 Platform: Zoom
 Number of interviewees: 8
 Estimated time: 20 minutes per person
 
-Agenda: Brief introduction about ‘Online Study Room’ -> Ask for personal information (gender, age, education background, major) -> Ask for consent -> Start recording -> Give participants tasks -> Observe participants’ actions and look for errors -> Ask questions about the issues -> Analyze transcripts
+**Agenda**: Brief introduction about ‘Online Study Room’ -> Ask for personal information (gender, age, education background, major) -> Ask for consent -> Start recording -> Give participants tasks -> Observe participants’ actions and look for errors -> Ask questions about the issues -> Analyze transcripts
 
-Tasklist (do not provide too much instruction to participants):
+**Tasklist** (do not provide too much instruction to participants):
 1.	Follow the rabbit to read the guide.
 2.	Log in and check my profile (users should finish these tasks: add ACM Library to the white list, move Github from the white list, check app white list, preview rabbit with hats, and go back to the main page)
 3.	Create a new private room and study alone. (users should finish these tasks: Edit study plan, set mic volume, set study time, set camera, invite friends, chat with friends, lock webpages, lock apps, leave too long, and finish studying)
@@ -32,7 +32,7 @@ Possible Questions for observer :
 5.	Don’t forget follow-up questions.
 
 
-Feedback:
+**Feedback**:
 1.	Some people mentioned that the guide bubble doesn’t look great enough, the UI requires more changes.
 2.	The home page should add a button to review the guide again and again for people who can’t quite remember how to use the website.
 3.	The private room seems to be too empty, so people want to make a clickable button on the chair to click to add friends.
@@ -41,6 +41,5 @@ Feedback:
 6.	People want to change or increase study time after joining into a room so they could study longer.
 7.	Some of the pop boxes don’t seem good for people to look at, so this requires UI changes as well.
 
-## Evaluation 3
 #  4. Showcase
 #  5. Reflection
