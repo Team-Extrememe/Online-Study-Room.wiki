@@ -29,7 +29,7 @@ Number of interviewees: 7
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/Reconstruct.jpg)  
 
 **Analysis on miro**  
-Miro link :
+Miro link : https://miro.com/app/board/o9J_l0eglh8=/
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/analyze%20low-fi%20evaluation.jpg)  
 
