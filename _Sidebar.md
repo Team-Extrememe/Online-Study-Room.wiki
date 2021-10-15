@@ -50,5 +50,5 @@
 # **Reference**
 #### 1. [**Prototye references**]
 #### 2. [**Code references**]
-[Prototype references]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Reference
+[Prototype references]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Reference#prototype-references
 [Code references]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Reference
