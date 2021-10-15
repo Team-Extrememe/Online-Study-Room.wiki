@@ -57,4 +57,6 @@ Possible Questions for observer :
 7.	Some of the pop boxes don’t seem good for people to look at, so this requires UI changes as well.
 
 #  4. Showcase
+Screenshot in Hi-Fi prototype evaluation:
+
 #  5. Reflection
