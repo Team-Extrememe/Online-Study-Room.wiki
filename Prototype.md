@@ -19,6 +19,7 @@ Number of interviewees: 7
 9.	Reconsider the function of restricting web pages. 
 10.	Design webpage minimize.
 	
+**Recnstruct whole features**  
 
 
 #  2. High Fidelity Prototype
