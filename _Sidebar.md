@@ -28,7 +28,7 @@
 ####  1. [Low Fidelity Prototype]
 ##### [Evaluation 1]
 ####  2. [High Fidelity Prototype]
-##### [Evaluation 3]
+##### [Evaluation 2]
 ####  3. [Showcase]
 ####  4. [Reflection]
 [Low Fidelity Prototype]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#1-low-fidelity-prototype
