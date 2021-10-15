@@ -28,7 +28,9 @@ Number of interviewees: 7
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/Reconstruct.jpg)  
 
-**Analysis on miro**
+**Analysis on miro**  
+
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/analyze%20low-fi%20evaluation.jpg)
 
 #  2. High Fidelity Prototype
 In this semester, we have conducted a low fidelity prototype and with a number of results from the interviewees. We skipped conducting a mid-fidelity prototype due to the team does not have enough time to make a high-level fidelity prototype and coding after if we made a mid-level fidelity prototype. Due to our low-fidelity prototype evaluation results, this prototype was created with more functionalities in mind and with more UI changes.
