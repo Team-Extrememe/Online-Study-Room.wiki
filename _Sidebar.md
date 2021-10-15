@@ -27,20 +27,16 @@
 # **Prototype**
 ####  1. [Low Fidelity Prototype]
 ##### [Evaluation 1]
-####  2. [Medium Fidelity Prototype]
-##### [Evaluation 2]
-####  3. [High Fidelity Prototype]
+####  2. [High Fidelity Prototype]
 ##### [Evaluation 3]
-####  4. [Showcase]
-####  5. [Reflection]
+####  3. [Showcase]
+####  4. [Reflection]
 [Low Fidelity Prototype]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#1-low-fidelity-prototype
-[Medium Fidelity Prototype]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#2-medium-fidelity-prototype
 [High Fidelity Prototype]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#3-high-fidelity-prototype
 [Showcase]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#4-showcase
 [Reflection]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#5-reflection
 [Evaluation 1]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#evaluation-1
-[Evaluation 2]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#evaluation-2
-[Evaluation 3]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#evaluation-3
+[Evaluation 2]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#evaluation-3
 
 # **Meetings and Stand-Ups**
 ####  1. [Meeting Agenda]
@@ -48,5 +44,5 @@
 [Meeting Agenda]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Meetings-and-Stand-Ups#1-meeting-agenda
 [Stand-Ups]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Meetings-and-Stand-Ups#2-stand-ups
 
-# [**Team Contract**]
+# **Team Contract**
 [**Team Contract**]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Team-Contract
