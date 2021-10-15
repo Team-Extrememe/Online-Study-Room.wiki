@@ -1,5 +1,7 @@
 #  1. Low Fidelity Prototype 
-Link: https://invis.io/J911OXZU368C
+Link: https://invis.io/J911OXZU368C  
+
+It can be seen from the outcomes of user research that most students are hard to concentrate during online learning, especially when they are studying individually offline.  Generally, people with poor self-control are easily distracted by other things such as smartphones and video games when they study alone.  However, due to the epidemic, students cannot freely go to the school library for self-study.  Therefore, our team designed a low-fidelity prototype of the online study room.  The self-study room is mainly to help people with poor self-control to forcibly get rid of external interference factors and be able to learn and supervise with friends.
 
 ## Evaluation:
 
