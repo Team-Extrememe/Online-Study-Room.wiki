@@ -36,7 +36,7 @@
 [Showcase]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#4-showcase
 [Reflection]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#5-reflection
 [Evaluation 1]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#evaluation-1
-[Evaluation 2]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#evaluation-2
+[Evaluation 2]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#evaluation-1
 
 # **Meetings and Stand-Ups**
 ####  1. [Meeting Agenda]
