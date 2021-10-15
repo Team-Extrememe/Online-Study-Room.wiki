@@ -16,7 +16,7 @@ Number of interviewees: 7
 6.	Need a button to skip guide or look through guide again.
 7.	Design block chat function.
 8.	May add text label under icons.
-9.      Reconsider the function of restricting web pages.
+9.	Reconsider the function of restricting web pages. 
 10.	Design webpage minimize.
 	
 
