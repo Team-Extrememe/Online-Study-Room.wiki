@@ -48,7 +48,7 @@
 [**Team Contract**]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Team-Contract
 
 # **Reference**
-#### 1. [**Prototye references**]
-#### 2. [**Code references**]
+####  1. [Meeting Agenda]
+####  2. [Code references]
 [Prototype references]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Reference#prototype-references
 [Code references]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Reference
