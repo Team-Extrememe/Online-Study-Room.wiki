@@ -59,5 +59,7 @@ Possible Questions for observer :
 #  4. Showcase
 Screenshot in Hi-Fi prototype evaluation:  
 
-![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/screenshot%20in%20hi-fi%20prototype%20evaluation1.jpg)
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/screenshot%20in%20hi-fi%20prototype%20evaluation1.jpg)  
+
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/screenshot%20in%20hi-fi%20prototype%20evaluation2.jpg)
 #  5. Reflection
