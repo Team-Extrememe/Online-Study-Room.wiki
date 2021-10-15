@@ -48,4 +48,4 @@
 [**Team Contract**]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Team-Contract
 
 # **Reference**
-[Reference]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Reference
+[**Reference**]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Reference
