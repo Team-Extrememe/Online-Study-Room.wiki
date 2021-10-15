@@ -51,4 +51,4 @@
 ####  1. [Meeting Agenda]
 ####  2. [Code references]
 [Prototype references]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Reference#prototype-references
-[Code references]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Reference
+[Code references]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Reference#code-references
