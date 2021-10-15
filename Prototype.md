@@ -1,10 +1,27 @@
 #  1. Low Fidelity Prototype 
 Link: https://invis.io/J911OXZU368C
 
-## Evaluation 1
-#  2. Medium Fidelity Prototype
-## Evaluation 2
-#  3. High Fidelity Prototype
+## Evaluation:
+
+Test method: Think Aloud  
+Platform: zoom  
+Number of interviewees: 7  
+
+**Feedback**
+1.	The number limit requirement used to distiguish self-study and meeting.
+2.	Users can join a public study room and study with strangers.
+3.	Free chat.
+4.	Design a study list to help users plan their own self-study time and can be kept in account.
+5.	Design a rewards function such as rabbit's decoration or room's decoration to motivate users.
+6.	Need a button to skip guide or look through guide again.
+7.	Design block chat function.
+8.	May add text label under icons.
+9.      Reconsider the function of restricting web pages.
+10.	Design webpage minimize.
+	
+
+
+#  2. High Fidelity Prototype
 In this semester, we have conducted a low fidelity prototype and with a number of results from the interviewees. We skipped conducting a mid-fidelity prototype due to the team does not have enough time to make a high-level fidelity prototype and coding after if we made a mid-level fidelity prototype. Due to our low-fidelity prototype evaluation results, this prototype was created with more functionalities in mind and with more UI changes.
 In this prototype, a reward system will be included due to people want to have some extra motivation during study alone or with their peers. There will be two different types of room for people to pick and one is private, the other one is public. The private room is for people who want to study with their friends and can invite them into the room. The public room is for people who can study with any people in the world and this room is also allowed to invite people. A task function will be added to let people remember what they need to do in the study room for the day.
 
