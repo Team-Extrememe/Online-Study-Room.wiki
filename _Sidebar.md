@@ -20,9 +20,8 @@
 
 # **Proposal**
 ####  1. [Proposal]
-####  2. [Proposal Appendix]
 [Proposal]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Proposal#1-proposal
-[Proposal Appendix]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Proposal#2-proposal-apendix
+
 
 # **Prototype**
 ####  1. [Low Fidelity Prototype]
