@@ -27,4 +27,3 @@ _Ernesto Pacheco-Velazquez. 2020. Using Gamification to Develop Self-Directed Le
 
 
 
-# 2. Additional Background Research
