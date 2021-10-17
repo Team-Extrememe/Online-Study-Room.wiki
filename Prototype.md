@@ -5,7 +5,7 @@ It can be seen from the outcomes of user research that most students are hard to
 
 ## Evaluation:  
 
-**Target**  
+**Purpose**  
 The purpose of the low fidelity prototype evaluation is to find out whether the functions we designed meet the requirements of target users and whether the presentation form of the functions meets the expectations of users.  Also, feedback on the UI and UX can be got from target users and provide basis for the subsequent prototype design.
 
 Test method: Think Aloud  
