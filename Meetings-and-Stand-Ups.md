@@ -6,7 +6,7 @@ Let's introduce the meeting agenda. We have a regular weekend meeting every week
 
 So far, our group has conducted stand-ups twice.
 
-
+### Week6 stand-up
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/standup1.png)
 
@@ -14,17 +14,19 @@ The above is the directory of slideshow for our first stand-up. This stand-up is
 
 The following is the related research work we did in this stand-up.
 
-
-
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/standup2.png) 
+
+week6 stand-up link: https://docs.google.com/presentation/d/178s99gGCMU_iHddSJvxo1R8d2prOpSQR/edit#slide=id.p3
+
+### Week8 stand-up
 
 The second stand-up has entered the later stage of the project. Our team has made the prototype of the project and completed user evaluation. In this stand-up, we mainly introduced the main functions of prototype, including how to learn with different people, reward mechanism for online self-study, etc. Then, we analyze the feedback from user evaluation and propose what changes we should make in final prototype. Finally, we look forward to our tasks in the next stage to ensure that the tasks can be completed within the deadline.
 
 The following is our demonstration of prototype in this stand-up.
 
-
-
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/standup3.png) 
+
+week8 stand-up link: https://docs.google.com/presentation/d/1yZECc0nPqoK9GvHCuIwxMIREGIPqP0G-ra_gT-nUVbo/edit#slide=id.p
 
 
 
