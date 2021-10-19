@@ -72,4 +72,6 @@ Facebook Free Icon [Image] (n.d.) Retrieved from https://www.flaticon.com/free-i
 Tik Tok Free Icon [Image] (n.d.) Retrieved from https://www.flaticon.com/free-icon/tik-tok_3046126
 
 # **Code references**
-
+1. https://www.w3schools.com/html/default.asp
+2. https://www.w3schools.com/css/default.asp
+3. https://www.w3schools.com/js/default.asp
