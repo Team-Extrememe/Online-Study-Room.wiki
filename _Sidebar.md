@@ -30,7 +30,7 @@
 ##### [Evaluation 2]
 [Low Fidelity Prototype]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#1-low-fidelity-prototype
 [High Fidelity Prototype]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#3-high-fidelity-prototype
-[Evaluation 1]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#evaluation-1
+[Evaluation 1]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#evaluation
 [Evaluation 2]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#evaluation-1
 
 # **Meetings and Stand-Ups**
