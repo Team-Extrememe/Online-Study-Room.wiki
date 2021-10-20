@@ -1,6 +1,6 @@
 # 1. Initial Background Research
 
-## Yiwei Zhao Literature Review
+## Literature Reviews
 ### Article 1
 _Laura Benvenuti, Els Rogier, and Gerrit C. van der Veer. 2012. E-learning in a distance learning curriculum: a workplace approach. In Proceedings of the 30th European Conference on Cognitive Ergonomics (ECCE '12). Association for Computing Machinery, New York, NY, USA, 185–188. DOI:https://doi.org/10.1145/2448136.2448177_
 
@@ -39,7 +39,17 @@ _Jinhan Choi, Jeongyun Han, Woochang Hyun, Hyunchul Lim, Sun Young Huh, SoHyun P
 _Gillian M. Bain and Ian Barnes. 2016. DISTANCE LEARNING. Students transition from face-to-face to distance learning. ACM Inroads 7, 1 (March 2016), 24–25. DOI:https://doi-org.ezproxy.library.uq.edu.au/10.1145/2875439_
 
 ### Article 10
-_Stanislav Ivanov and Juliana Peneva. 2007. Distance learning courses in computer science: initiation and design. In Proceedings of the 2007 international conference on Computer systems and technologies (CompSysTech '07). Association for Computing Machinery, New York, NY, USA, Article 77, 1–6. DOI:https://doi-org.ezproxy.library.uq.edu.au/10.1145/1330598.1330680_
+_Stanislav Ivanov and Juliana Peneva. 2007. Distance learning courses in computer science: initiation and design. In Proceedings of the 2007 international conference on Computer systems and technologies (CompSysTech '07). Association for Computing Machinery, New York, NY, USA, Article 77, 1–6. DOI:https://doi-org.ezproxy.library.uq.edu.au/10.1145/1330598.1330680_  
+
+## Summary
+In our domain research, we draw some important conclusions:  
+1. A good online learning environment will make students more engaged and active when studying online. (e.g. open discussion forum)  
+2. Students’ effort becomes more important in distance learning. For computer science related domains, visualization tools will bring students a better comprehension.  
+3. Neurotic students will be more willing to adopt online learning, because they will be less anxious and frustrated compared with face-to-face learning.  
+4. Although there are many educational resources with a low cost like MOOCs, the outcome of online learning is not ideal, because students will also become less self-disciplined when using virtual communities and mobile platforms.  
+5. Gamification is a good way to develop students’ self-developed habits.  
+
+
 
 
 
