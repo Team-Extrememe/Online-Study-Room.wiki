@@ -82,6 +82,94 @@ Possible Questions for observer :
 6.	People want to change or increase study time after joining into a room so they could study longer.
 7.	Some of the pop boxes don’t seem good for people to look at, so this requires UI changes as well.
 
+## Observation notes  
+**Participant A**  
+Gender: Male  
+Age: 23  
+Educational Background: Undergraduate  
+Major: Hospitality Management  
+Time: 1/10/2021  
+**Issue 1**  
+Description: Unable to edit personal information in My Profile page  
+Q: What did you expect to happen?  
+A: Users should be able to modify personal information, such as major.  
+**Issue 2**  
+Description: When creating a private room, ‘Time Setting’ makes users confused, since users need to set study time once again after entering the room.  
+Q: Any elements on the interface make you confused?  
+A: The camera and mic icons are not clear. I don’t know how to open and close them.  
+**Issue 3**  
+Description: Users are unable to zoom in and zoom out the camera.  
+Q: What did you expect to happen?  
+A: When users click the camera on the right hand side, they should be able to zoom in and observe others.  
+**Issue 4**  
+Description: There is no collective learning atmosphere in the public study room. The experience is quite similar to ‘study alone’.  
+Q: What did you expect to happen?  
+A: Users are able to check how many people are studying in the current room, who joined the room and who left the room. And there is a leader board to show people who stayed in the room for the longest time.  
+
+**Participant B**  
+Gender: Female  
+Age: 23  
+Educational Background: Postgraduate  
+Major: Interaction Design  
+Time: 4/10/2021  
+**Issue 1**  
+Description: The user does not notice that the rabbit guide has been finished.  
+Q: What did you expect to happen?  
+A: When users come to the final step, there should be a prompt to tell users the guide has been finished. And on the main page there should be a question mark to help new users to go through the guide one more time.  
+**Issue 2**  
+Description: The bar chart does not have an axis, so the user will be confused about whether the study time will be calculated per day or per week.  
+Q: What did you expect to happen?  
+A: You should tell users the way you calculate the total study time, like from Monday to Friday.  
+**Issue 3**  
+Description: Users are confused about the camera icon and mic icon in the private room and public room pop up boxes.  
+Q: What did you expect to happen?  
+A: There should be some text description if opening the camera is compulsory (now both of the two icons are not clickable).  
+**Issue 4**  
+Description: It is unnecessary to choose the date when adding a daily task.  
+Q: What did you expect to happen?  
+A: Change the ‘daily task’ to ‘to-do list’, and users are able to edit all the tasks in one time.  
+**Issue 5**  
+Description: User misunderstood the function of the ‘go back’ icon on the top right corner.  
+Q: Any elements on the interface make you confused?  
+A: I thought I would minimize this webpage when clicking the icon, but it directly stopped my studying and brought me back to the main page.  
+
+**Participant C**  
+Gender: Female  
+Age: 27  
+Educational Background: Undergraduate  
+Occupation: teacher  
+Time: 2/10/2021  
+**Issue 1**  
+Description:  “Web page lock feels a little weak. If I want to open an entertainment webpage to learn, such as youtube, but because this webpage is not locked, can I watch other videos on youtube? If it is locked, what should I do if I need to open this webpage to learn?”  
+Q: How do you think this function can be modified?  
+A: It's hard. The software itself is very dependent on consciousness, but this is an uncontrollable factor.  
+**Issue 2**  
+Description: “Does the study list have a reminder function?”  
+Q: What do you think the reminder function works?  
+A: If I did not complete the goal set today, then when I use it the next day, I need to remind myself whether I need to continue to complete the task that was not completed yesterday.  
+**Issue 3**  
+Description: “If I leave the monitoring area, I may not be able to see it only by the information prompt”  
+Q: Do you have any suggestions for changes?  
+A: Can you add sound effects when the rabbit is reminding? Sound will definitely attract attention more than information.  
+**Issue 4**  
+Description: “The page is too white. ”  
+Q: Do you have any suggestions for changes?  
+A: It is recommended to replace it with a beige background. Looking at the white background for a long time, my eyes are very uncomfortable.  
+
+**Participant D**  
+Gender: Male  
+Age: 25  
+Educational Background: Postgraduate  
+Major: IT  
+Time: 5/10/2021  
+
+
+
+
+
+
+
+
 **Screenshot in Hi-Fi prototype evaluation**:  
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/screenshot%20in%20hi-fi%20prototype%20evaluation1.jpg)  
