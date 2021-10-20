@@ -8,3 +8,4 @@
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/team%20members.png)  
 
 **Communication Agreement & Conflict Resolution Agreement**:  
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/agreement1.png)
