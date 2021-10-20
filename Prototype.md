@@ -39,7 +39,10 @@ Miro link : https://miro.com/app/board/o9J_l0eglh8=/
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/analyze%20low-fi%20evaluation.jpg)  
 
-![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/low-fi%20summary.jpg)
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/low-fi%20summary.jpg)  
+
+#  3. Additional Design Requirements  
+
 
 
 #  2. High Fidelity Prototype
