@@ -24,9 +24,10 @@
 
 
 # **Prototype**
-####  1. []
-####  1. [Low Fidelity Prototype]
+####  1. [Initial Design Requirements]
+####  2. [Low Fidelity Prototype]
 ##### [Evaluation 1]
+####  3. [Additional Design Requirements]
 ####  2. [High Fidelity Prototype]
 ##### [Evaluation 2]
 [Low Fidelity Prototype]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#1-low-fidelity-prototype
