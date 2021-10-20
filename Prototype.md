@@ -73,10 +73,8 @@ Possible Questions for observer :
 6.	People want to change or increase study time after joining into a room so they could study longer.
 7.	Some of the pop boxes don’t seem good for people to look at, so this requires UI changes as well.
 
-#  4. Showcase
-Screenshot in Hi-Fi prototype evaluation:  
+**Screenshot in Hi-Fi prototype evaluation**:  
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/screenshot%20in%20hi-fi%20prototype%20evaluation1.jpg)  
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/screenshot%20in%20hi-fi%20prototype%20evaluation2.jpg)
-#  5. Reflection
