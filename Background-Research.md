@@ -32,6 +32,16 @@ _Rebecca Vivian, Katrina Falkner, and Nickolas Falkner. 2013. Analysing computer
 ### Article 7
 _Xiaobing Zhu, Bo Zhang, Qubo Yang, Silan Zhu, Zhihua He, and Luyun Chen. 2020. The Integrated Model of Online and Offline Education and Training of Student Activists. In* *Proceedings of the 2020 International Conference on Cyberspace Innovation of Advanced Technologies* *(CIAT 2020). Association for Computing Machinery, New York, NY, USA, 565–569. DOI:https://doi-org.ezproxy.library.uq.edu.au/10.1145/3444370.3444628_
 
+### Article 8
+_Jinhan Choi, Jeongyun Han, Woochang Hyun, Hyunchul Lim, Sun Young Huh, SoHyun Park, and Bongwon Suh. 2019. Leveraging Smartwatches to Estimate Students' Perceived Difficulty and Interest in Online Video Lectures. In Proceedings of the 2019 11th International Conference on Education Technology and Computers (ICETC 2019). Association for Computing Machinery, New York, NY, USA, 171–175. DOI:https://doi-org.ezproxy.library.uq.edu.au/10.1145/3369255.3369291_
+
+### Article 9
+_Gillian M. Bain and Ian Barnes. 2016. DISTANCE LEARNING. Students transition from face-to-face to distance learning. ACM Inroads 7, 1 (March 2016), 24–25. DOI:https://doi-org.ezproxy.library.uq.edu.au/10.1145/2875439_
+
+### Article 10
+_Stanislav Ivanov and Juliana Peneva. 2007. Distance learning courses in computer science: initiation and design. In Proceedings of the 2007 international conference on Computer systems and technologies (CompSysTech '07). Association for Computing Machinery, New York, NY, USA, Article 77, 1–6. DOI:https://doi-org.ezproxy.library.uq.edu.au/10.1145/1330598.1330680_
+
+
 
 
 
