@@ -45,7 +45,7 @@ Miro link : https://miro.com/app/board/o9J_l0eglh8=/
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/additional%20requirements1.png)
 
 
-#  2. High Fidelity Prototype
+#  4. High Fidelity Prototype
 Link: https://350dur.axshare.com/#id=c5k599&p=home_guide1&sc=3&g=1  
 
 In this semester, we have conducted a low fidelity prototype and with a number of results from the interviewees. We skipped conducting a mid-fidelity prototype due to the team does not have enough time to make a high-level fidelity prototype and coding after if we made a mid-level fidelity prototype. Due to our low-fidelity prototype evaluation results, this prototype was created with more functionalities in mind and with more UI changes.
