@@ -49,7 +49,7 @@ In our domain research, we draw some important conclusions:
 4. Although there are many educational resources with a low cost like MOOCs, the outcome of online learning is not ideal, because students will also become less self-disciplined when using virtual communities and mobile platforms.  
 5. Gamification is a good way to develop students’ self-developed habits.  
 6. The author believes that in the CS university curriculum, the team cooperation method needs to be further improved to make the cooperation between team members more smooth.
-7. Xiaobing pointed out in the eighth paper that offline learning can be used as a supplement to online learning, so as to make up for the disadvantage that online learning cannot be supervised.
+7. Xiaobing pointed out that offline learning can be used as a supplement to online learning, so as to make up for the disadvantage that online learning cannot be supervised.
 8. Jinhan pointed out that reducing the difficulty of teaching materials can improve students' interest in learning.
 9. Gillian put the same group of students in face-to-face and online learning environments to observe their changes. The conclusion shows that students need higher self driving force online to make up for the lack of supervision and interaction.
 10. Stanislav proposed in his paper that lecturers should design small learning units, such as taking 30 minutes as a unit, and require students to complete small executive tasks, so as to avoid the characteristics that students may not concentrate and online learning is easy to be affected by external factors.
