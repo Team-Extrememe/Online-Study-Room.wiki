@@ -166,8 +166,106 @@ Time: 5/10/2021
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_interview_7.JPG)
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_interview_8.JPG)
 
+**Participant E**  
+Gender: Female  
+Age: 21  
+Educational Background: Postgraduate  
+Major: Information Technology  
+Time: 04/10/2021  
+**Issue 1**  
+Description (what happened): The setting time pop-up window that appears when a user just enters the public room will make me feel uncomfortable.  
+Q: What did you expect to happen?  
+A: It is better not to have any pop-up windows when users enter a new interface.  And users can click on the icon and set.  
+**Issue 2**  
+Description: The location of the task list is not appropriate.  
+Q: What did you expect to happen?  
+A: Two situations.  One is that the task list is a pop-up window and does not come up on the right corner.  Another is that the task list stays on the right corner(or somewhere) and does not need an icon.  
+**Issue 3**  
+Description: The warning (color or language) when exiting the public room makes me feel uncomfortable.  
+Q: What did you expect to happen?  
+A: Before exiting the room, the system could pop up the prompt to confirm again (Yes or No)  
+**Issue 4**  
+Description: The camera in the public room is forced.  
+Q: What did you expect to happen?  
+A: The camera in the public room should be freely switched on and off.  
+Q: Any elements on the interface make you confused?  
+A: I tried to click the empty chair to invite my friends to a private room.  This may be my operating habit, but hopefully it could be added.  Also, if I could change the position of my character that is better.  
 
 
+**Participant F**  
+Gender: Female  
+Age: 24  
+Educational Background: Postgraduate  
+Major: International Business & Information System  
+Time: 05/10/2021  
+_**Task 1**_  
+No issues and confusion  
+_**Task 2**_  
+**Issue 1**  
+Q: Do you have any confusion about the profile page?  
+A: No confusion, but I want to click and modify personal information.  
+_**Task 3**_  
+**Issues 2**
+Description: Will users who have been away for around (5-10 mins) have a prompt sound?  
+Q：What did you expect to happen?  
+A：If uses leave too long, they could receive a warning sound or may be removed from the room.  But before they are removed, the system should set the countdown for them.  
+Q: Do you have any confusion?  
+**A: The content at the top of the page and the left of the search bar makes me confused.  If possible, it could be canceled.  **
+_**Task 4**_  
+**Issue 3**
+Description: Public room interface have wrong interaction  
+Q: Do you have any confusion?  
+A: First, as I finish the invention, the interface will jump to a private room.  Secondly, my own character in the public room is not clear, and I cannot find it.  Secondly, the colors of the pop-up window (turn off camera and existing warning) are too ugly and make the text dim.  
+Q What did you expect to happen?  
+A: Texts on the interface should be clear and correct.  You can check your text again.  There are some errors.  If possible, add a rabbit with a crying face.  
+**Issues 4**  
+There is no interaction for jumping to the finish study interface.  
+
+**Participant G**  
+Gender: Female  
+Age: 27  
+Educational Background: Undergraduate  
+Occupation: Information Technology  
+Time: 2/10/2021  
+**Issue 1**  
+Description: The design of the rabbit chat box is too ugly. I think the introduction of mobile phones and the Internet should be separated. It seems that there are too many words. I think the guide should be as concise as possible. The navigation ended suddenly….  
+Q：what did you except to happen？  
+A: The introduction of locking the phone and locking the computer should be separated. Because I think their functions are different. So you'd better introduce these two functions separately. Otherwise, it seems too many words, it will make people lose patience.  
+**Issue 2**  
+Description: Attempt to add whitelist in batches failed  
+Q:what did you except to happen？  
+A:When I look up some references, I may need to upload a lot of whitelisted pages. I hope to increase the function of batch  
+**Issue 3**  
+Description: I received a lovely gift, but I don't know where I can use this gift. I tried to invite friends, but no friends showed up. When I clicked the back button, I went back to the homepage without a confirmation page, which is not good. Why is adding task instead of selecting time after entering?   What should I do if I don’t have any tasks?  
+Q: Do you think you should choose time instead of task first, right? why  
+A:I think not everyone has a schedule when they study, but everyone needs to choose the time of study, right?  
+Q:what did you except to happen？  
+A：I didn't find a place to decorate my rabbit with a cute headband. This feature is very attractive to me, I hope you can improve it  
+**Issue 4**  
+no issues  
+
+**Participant H**  
+Gender: Male  
+Age: 31  
+Educational Background: Undergraduate  
+Occupation: Landscape  
+Time: 4/10/2021  
+**Issue 1**  
+Description: The navigation obscures the function. For example, the second guide: the dialog box covers the function. I didn't react. It would be better to add partial lighting or drawing circles in the subsequent design, because it will let me know which part of the guide is introducing.  
+Q：what did you expect to happen？  
+A: I expect the background of the page to be grey or black and only the highlighted part of the guide should display to the user so the user know what is the guide referring to.  
+**Issue 2**  
+Description: no issues happened  
+**Issue 3**  
+Description:Failed to lock phone and computer  
+Q:What are the issues ,why?  
+A:The order in which the icons are clicked is confusing. You cannot lock the phone after selecting the time.  
+Q:what did you except to happen？  
+A：I hope that I can set the study time first, but the time will not start. Then I will invite friends, and when friends come, we will lock the webpage and app together. Then the time began to count, we study together.  
+**Issue 4**  
+Description:no issues  
+Q:what did you except to happen？  
+A：I hope I can add a custom discription for  the task function. For example, I am a designer, and I hope to describe some tasks when doing certain designed tasks. I may write relatively long sentences and may have 1, 2, or 3 points…  
 
 
 
@@ -176,4 +274,6 @@ Time: 5/10/2021
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/screenshot%20in%20hi-fi%20prototype%20evaluation1.jpg)  
 
-![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/screenshot%20in%20hi-fi%20prototype%20evaluation2.jpg)
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/screenshot%20in%20hi-fi%20prototype%20evaluation2.jpg)  
+
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_interview_9.JPG)  
