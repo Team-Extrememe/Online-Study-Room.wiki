@@ -33,7 +33,7 @@ Miro link : https://miro.com/app/board/o9J_l0eglh8=/
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/analyze%20low-fi%20evaluation.jpg)  
 
-![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/results.jpg)
+
 
 #  2. High Fidelity Prototype
 Link: https://350dur.axshare.com/#id=c5k599&p=home_guide1&sc=3&g=1  
