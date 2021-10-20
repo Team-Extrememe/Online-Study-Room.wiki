@@ -28,12 +28,8 @@
 ##### [Evaluation 1]
 ####  2. [High Fidelity Prototype]
 ##### [Evaluation 2]
-####  3. [Showcase]
-####  4. [Reflection]
 [Low Fidelity Prototype]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#1-low-fidelity-prototype
 [High Fidelity Prototype]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#3-high-fidelity-prototype
-[Showcase]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#4-showcase
-[Reflection]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#5-reflection
 [Evaluation 1]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#evaluation-1
 [Evaluation 2]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#evaluation-1
 
