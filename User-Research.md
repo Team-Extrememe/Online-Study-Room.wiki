@@ -238,4 +238,4 @@ He found an online study room.  He registered and logged in to his account, and 
 # 4. User personas
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/persona1.png)  
 
-![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/persona)
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/persona2.jpg)
