@@ -83,7 +83,7 @@ Possible Questions for observer :
 7.	Some of the pop boxes don’t seem good for people to look at, so this requires UI changes as well.
 
 ## Observation notes  
-**Participant A**  
+>**Participant A**  
 Gender: Male  
 Age: 23  
 Educational Background: Undergraduate  
@@ -106,7 +106,9 @@ Description: There is no collective learning atmosphere in the public study room
 Q: What did you expect to happen?  
 A: Users are able to check how many people are studying in the current room, who joined the room and who left the room. And there is a leader board to show people who stayed in the room for the longest time.  
 
-**Participant B**  
+***
+
+>**Participant B**  
 Gender: Female  
 Age: 23  
 Educational Background: Postgraduate  
@@ -133,7 +135,9 @@ Description: User misunderstood the function of the ‘go back’ icon on the to
 Q: Any elements on the interface make you confused?  
 A: I thought I would minimize this webpage when clicking the icon, but it directly stopped my studying and brought me back to the main page.  
 
-**Participant C**  
+***
+
+>**Participant C**  
 Gender: Female  
 Age: 27  
 Educational Background: Undergraduate  
@@ -156,7 +160,9 @@ Description: “The page is too white. ”
 Q: Do you have any suggestions for changes?  
 A: It is recommended to replace it with a beige background. Looking at the white background for a long time, my eyes are very uncomfortable.  
 
-**Participant D**  
+***
+
+>**Participant D**  
 Gender: Male  
 Age: 25  
 Educational Background: Postgraduate  
@@ -166,7 +172,9 @@ Time: 5/10/2021
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_interview_7.JPG)
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_interview_8.JPG)
 
-**Participant E**  
+***
+
+>**Participant E**  
 Gender: Female  
 Age: 21  
 Educational Background: Postgraduate  
@@ -191,8 +199,9 @@ A: The camera in the public room should be freely switched on and off.
 Q: Any elements on the interface make you confused?  
 A: I tried to click the empty chair to invite my friends to a private room.  This may be my operating habit, but hopefully it could be added.  Also, if I could change the position of my character that is better.  
 
+***
 
-**Participant F**  
+>**Participant F**  
 Gender: Female  
 Age: 24  
 Educational Background: Postgraduate  
@@ -221,7 +230,9 @@ A: Texts on the interface should be clear and correct.  You can check your text 
 **Issues 4**  
 There is no interaction for jumping to the finish study interface.  
 
-**Participant G**  
+***
+
+>**Participant G**  
 Gender: Female  
 Age: 27  
 Educational Background: Undergraduate  
@@ -244,7 +255,9 @@ A：I didn't find a place to decorate my rabbit with a cute headband. This featu
 **Issue 4**  
 no issues  
 
-**Participant H**  
+***
+
+>**Participant H**  
 Gender: Male  
 Age: 31  
 Educational Background: Undergraduate  
