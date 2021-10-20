@@ -277,3 +277,9 @@ A：I hope I can add a custom discription for  the task function. For example, I
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/screenshot%20in%20hi-fi%20prototype%20evaluation2.jpg)  
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_interview_9.JPG)  
+
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_interview_12.JPG)  
+
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_interview_13.JPG)  
+
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_interview_14.JPG)  
