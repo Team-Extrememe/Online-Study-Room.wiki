@@ -163,8 +163,8 @@ Educational Background: Postgraduate
 Major: IT  
 Time: 5/10/2021 
  
-![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_interview_7.jpg)
-![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_interview_8.jpg)
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_interview_7.JPG)
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/high_interview_8.JPG)
 
 
 
