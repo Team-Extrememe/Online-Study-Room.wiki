@@ -28,7 +28,7 @@
 ####  2. [Low Fidelity Prototype]
 ##### [Evaluation 1]
 ####  3. [Additional Design Requirements]
-####  2. [High Fidelity Prototype]
+####  4. [High Fidelity Prototype]
 ##### [Evaluation 2]
 [Initial Design Requirements]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#1-initial-design-requirements
 [Low Fidelity Prototype]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Prototype#1-low-fidelity-prototype
