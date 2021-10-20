@@ -26,4 +26,12 @@ _Ernesto Pacheco-Velazquez. 2020. Using Gamification to Develop Self-Directed Le
 
 
 
+### Article 6
+_Rebecca Vivian, Katrina Falkner, and Nickolas Falkner. 2013. Analysing computer science students' teamwork role adoption in an online self-organised teamwork activity. In* *Proceedings of the 13th Koli Calling International Conference on Computing Education Research* *(Koli Calling '13). Association for Computing Machinery, New York, NY, USA, 105–114. DOI:https://doi-org.ezproxy.library.uq.edu.au/10.1145/2526968.2526980_
+
+### Article 7
+_Xiaobing Zhu, Bo Zhang, Qubo Yang, Silan Zhu, Zhihua He, and Luyun Chen. 2020. The Integrated Model of Online and Offline Education and Training of Student Activists. In* *Proceedings of the 2020 International Conference on Cyberspace Innovation of Advanced Technologies* *(CIAT 2020). Association for Computing Machinery, New York, NY, USA, 565–569. DOI:https://doi-org.ezproxy.library.uq.edu.au/10.1145/3444370.3444628_
+
+
+
 
