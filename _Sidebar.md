@@ -44,9 +44,9 @@
 [Meeting Agenda]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Meetings-and-Stand-Ups#1-meeting-agenda
 [Stand-Ups]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Meetings-and-Stand-Ups#2-stand-ups
 
-# **Team workflow**
-####   [Team workflow & task allocations]
-[Team workflow & task allocations]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Team-workflows#team-workflows-and-task-allocations
+# **Task allocation**
+####   [Task allocations]
+[Task allocations]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Team-workflows#team-workflows-and-task-allocations
 
 # Team Contract
 ####   [Team Contract]
