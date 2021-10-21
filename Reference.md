@@ -72,6 +72,6 @@ Facebook Free Icon [Image] (n.d.) Retrieved from https://www.flaticon.com/free-i
 Tik Tok Free Icon [Image] (n.d.) Retrieved from https://www.flaticon.com/free-icon/tik-tok_3046126
 
 # **Code references**
-1. HTML tutorial.(n.d.). Retrieve from https://www.w3schools.com/html/default.asp
-2. CSS tutorial.(n.d.). Retrieve from https://www.w3schools.com/css/default.asp
-3. Javascript tutorial.(n.d.). Retrieve from https://www.w3schools.com/js/default.asp
+1. HTML tutorial.(n.d.). Retrieved from https://www.w3schools.com/html/default.asp
+2. CSS tutorial.(n.d.). Retrieved from https://www.w3schools.com/css/default.asp
+3. Javascript tutorial.(n.d.). Retrieved from https://www.w3schools.com/js/default.asp
