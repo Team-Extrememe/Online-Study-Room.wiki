@@ -2,7 +2,7 @@
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/initial%20requirements1.png)  
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/initial%20requirements2.png)
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/initial%20requirements3.png)
-![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/initial%20requirements4.png)
+
 
 #  2. Low Fidelity Prototype 
 Link: https://invis.io/J911OXZU368C  
