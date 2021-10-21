@@ -32,7 +32,7 @@ Number of interviewees: 7
 	
 **Recnstruct whole features**  
 
-![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/Reconstruct.jpg)  
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/restruction.jpg)  
 
 **Analysis on miro**  
 Miro link : https://miro.com/app/board/o9J_l0eglh8=/
