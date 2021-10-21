@@ -225,11 +225,11 @@ Turning my mic and camera could definitely force me into the discussion since ev
 * Did take notes for the core contents and information during the class
 * Did look at the phone for a few times to see if there are any messages
 
-# 3. User scenarios
+# 3. User scenario
 _**scenario**_  
 Sam, 26 years old, is a postgraduate student studying in Australia.  He goes to school almost every day because of courses.  Even on weekends, he would go to the school library for self-learning.  He feels that learning in a library would be more efficient.  
   
-However, due to the impact of the COVID-19 epidemic, he has to study online at home.  After a while, he found it difficult to concentrate, especially when he was learning independently, he would be unconsciously attracted by computers or mobile phones.  Which led to low learning efficiency.  
+However, due to the impact of the COVID-19 epidemic, he has to study online at home.  After a while, he found it difficult to concentrate, especially when he was learning independently, he would be unconsciously attracted by computers or mobile phones, which led to low learning efficiency.  
   
 He found an online study room.  He registered and logged in to his account, and then saw a cute assistant on the homepage.  According to the guidelines of the assistant, he found the self-study room.  Before starting the self-study, he invited his friends to join the self-study through the email.  Then, he chose to learn for one hour.  During self-study, he found that he would be punished for opening some web pages or game software.  At the end of self-study, he felt that learning in this online study room is efficient and more concentrated.  He thinks this online study room is beneficial for the external student and he wants to share it with his classmates to learn and supervise each other.
 
