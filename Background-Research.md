@@ -75,7 +75,7 @@ In our domain research, we draw some important conclusions:
 9. Gillian put the same group of students in face-to-face and online learning environments to observe their changes. The conclusion shows that students need higher self driving force online to make up for the lack of supervision and interaction.
 10. Stanislav proposed in his paper that lecturers should design small learning units, such as taking 30 minutes as a unit, and require students to complete small executive tasks, so as to avoid the characteristics that students may not concentrate and online learning is easy to be affected by external factors.  
 11. Videos provides visual support of the content that people were learning, and videos helps to explain more clearly and help people understand content more easily.  
-12. Read and engage in active learning, interacting, reflecting, and producing. Study together to help each other create new products and reflect on each other.  
+12. Since students have fewer resources while doing self-redirected learning, they could read and engage in active learning, interacting, reflecting, and producing at a study platform. Study together to help each other create new products and reflect on each other.  
 13. Prototype a casual game to encourage students to self-study. One of the powerful ways to help students when they get bored on doing usual studies.  
 14. People at a higher position knew what they needed and have high pressure on themselves which turns to strong motivations and force them to study.
 15. Students with a language barrier are more willing to study online since they can review the recording as many times and they want.
