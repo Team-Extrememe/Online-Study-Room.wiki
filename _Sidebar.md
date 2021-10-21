@@ -1,6 +1,6 @@
-# **Introduction**
+# **Home**
 ####   [Poster]
-[Poster]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Introduction
+[Poster]: https://github.com/Team-Extrememe/Online-Study-Room/wiki
 
 
 # **Background Research**
