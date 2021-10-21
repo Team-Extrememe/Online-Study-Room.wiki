@@ -46,7 +46,7 @@
 
 # **Task allocation**
 ####   [Task allocations]
-[Task allocations]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Team-workflows#team-workflows-and-task-allocations
+[Task allocations]: https://github.com/Team-Extrememe/Online-Study-Room/wiki/Task-allocation
 
 # Team Contract
 ####   [Team Contract]
