@@ -43,6 +43,7 @@ Miro link : https://miro.com/app/board/o9J_l0eglh8=/
 
 #  3. Additional Design Requirements  
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/additional%20requirements1.png)
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/additional%20requirements2.png)
 
 
 #  4. High Fidelity Prototype
