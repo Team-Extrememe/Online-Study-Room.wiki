@@ -2,7 +2,7 @@
 
 ## Fangjie Zhu additional research
 
-Under the influence of covid-19, about 1.38 billion learners are affected, so they have to participate in online learning. Although online learning is very convenient, it puts forward high requirements for students' self-motivation.
+Under the influence of covid-19, about 1.38 billion learners are affected, so they have to participate in online learning. Although online learning is very convenient, it requires high requirements for students' self-motivation.
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/statics.png) 
 link:https://www.weforum.org/agenda/2020/04/coronavirus-education-global-covid19-online-digital-learning/
