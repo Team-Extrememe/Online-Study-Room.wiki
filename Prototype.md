@@ -37,7 +37,7 @@ Number of interviewees: 7
 **Analysis on miro**  
 Miro link : https://miro.com/app/board/o9J_l0eglh8=/
 
-![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/analyze%20low-fi%20evaluation.jpg)  
+![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/lo-fi%20evaluation%20analysis.jpg)  
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/low-fi%20summary.jpg)  
 
