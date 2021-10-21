@@ -13,17 +13,16 @@ In order to verify the conclusion, we conducted two round interviews.
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/r2.png)  
 
-The results of the first round interview show that most students reported that they thought they found it difficult to concentrate, used unfriendly tools, had less interaction with tutor, and had a delay in getting feedback. 
+The results of the first round interview show that most students thought they found it difficult to concentrate, used unfriendly tools, had less interaction with tutor, and had a delay in getting feedback. 
 
 The above factors have troubled their e-learning. Our team hopes to find out one of the more important factors and put forward solutions. Therefore, we conducted a second round of interviews.
 
-The result of the second round interview shows that students believe a good learning atmosphere is very important, which can help them focus on the course material. They hope to supervise each other in e-learning and limit the number of mobile phones used during learning. Interviewees believe that the above practices are helpful to improve their concentration.
+The result of the second round interview shows that students believe a good learning atmosphere is very important, which can help them focus on the course material. They hope to supervise each other in e-learning and limit the times of mobile phones used during learning. Interviewees believe that the above practices are helpful to improve their concentration.
 
-In order to improve the accuracy of the interview, our team members observed a student in the online class. The results show that students who study online are easily distracted when they encounter difficulties in class. They may start playing mobile phones or browsing irrelevant information. Our team believes that there is a positive correlation between the effectiveness of supervision and the degree of concentration. The results of the observation and the previous results of two rounds interviews are similar.
+In order to improve the accuracy of the interview, our team members observed two student in the online class. The results show that students who study online are easily distracted when they encounter difficulties in class. They may start playing mobile phones or browsing irrelevant information. Our team believes that there is a positive correlation between the effectiveness of supervision and the degree of concentration. The results of the observation and the previous results of two rounds interviews are similar.
 
 ![](https://github.com/Team-Extrememe/Online-Study-Room/blob/main/Images/observation.png)  
 
-After completing two rounds of interviews and one observation, our team believes that an online self-study room that encourages students to supervise each other can be designed to improve students' learning efficiency. Our team hopes to find relevant literature to support that study group is an effective learning model.
 
 ### Value of study groups: Why we should stick together
 Bills, H., & Kaufman, J. (2020). Value of study groups: Why we should stick together. Journal of Paediatrics and Child Health, 56(9), 1479–1480. https://doi.org/10.1111/jpc.14719
