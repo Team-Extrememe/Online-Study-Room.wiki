@@ -4,7 +4,7 @@ Let's introduce the meeting agenda. We have a regular weekend meeting every week
 
 # 2. Stand-Ups
 
-So far, our group has conducted stand-ups twice.
+So far, our group did two stand-ups in week6 and week8 respectively.
 
 ### Week6 stand-up
 
@@ -20,7 +20,7 @@ week6 stand-up link: https://docs.google.com/presentation/d/178s99gGCMU_iHddSJvx
 
 ### Week8 stand-up
 
-The second stand-up has entered the later stage of the project. Our team has made the prototype of the project and completed user evaluation. In this stand-up, we mainly introduced the main functions of prototype, including how to learn with different people, reward mechanism for online self-study, etc. Then, we analyze the feedback from user evaluation and propose what changes we should make in final prototype. Finally, we look forward to our tasks in the next stage to ensure that the tasks can be completed within the deadline.
+In the second stand-up, we entered the later stage of the project. Our team has made the prototype of the project and completed user evaluation. In this stand-up, we mainly introduced the main functions of prototype, including how to learn with different people, reward mechanism for online self-study, etc. Then, we analyzed the feedback from user evaluation and propose what changes we should make in final prototype. Finally, we look forward to our tasks in the next stage to ensure that the tasks can be completed within the deadline.
 
 The following is our demonstration of prototype in this stand-up.
 
