@@ -1,5 +1,23 @@
 # 1. Initial Background Research
 
+## Summary
+In our domain research, we draw some important conclusions:  
+1. A good online learning environment will make students more engaged and active when studying online. (e.g. open discussion forum)  
+2. Students’ effort becomes more important in distance learning. For computer science related domains, visualization tools will bring students a better comprehension.  
+3. Neurotic students will be more willing to adopt online learning, because they will be less anxious and frustrated compared with face-to-face learning.  
+4. Although there are many educational resources with a low cost like MOOCs, the outcome of online learning is not ideal, because students will also become less self-disciplined when using virtual communities and mobile platforms.  
+5. Gamification is a good way to develop students’ self-developed habits.  
+6. Rebecca Vivian believes that in the CS university curriculum, the online team cooperation method needs to be further improved to make the cooperation between team members more smooth.
+7. Xiaobing pointed out that offline learning can be used as a supplement to online learning, so as to make up for the disadvantage that online learning cannot be supervised.
+8. Jinhan pointed out that reducing the difficulty of teaching materials can improve students' interest in online learning.
+9. Gillian put the same group of students in face-to-face and online learning environments to observe their changes. The conclusion shows that students need higher self driving force online to make up for the lack of supervision and interaction.
+10. Stanislav proposed in his paper that lecturers should design small learning units, such as taking 30 minutes as a unit, and require students to complete small executive tasks, so as to avoid the characteristics that students may not concentrate and online learning is easy to be affected by external factors.  
+11. Videos provides visual support of the content that people were learning, and videos helps to explain more clearly and help people understand content more easily.  
+12. Since students have fewer resources while doing self-redirected learning, they could read and engage in active learning, interacting, reflecting, and producing at a study platform. Study together to help each other create new products and reflect on each other.  
+13. Prototype a casual game to encourage students to self-study. One of the powerful ways to help students when they get bored on doing usual studies.  
+14. People at a higher position knew what they needed and have high pressure on themselves which turns to strong motivations and force them to study.
+15. Students with a language barrier are more willing to study online since they can review the recording as many times and they want.
+
 ## Literature Reviews
 ### Article 1
 _Laura Benvenuti, Els Rogier, and Gerrit C. van der Veer. 2012. E-learning in a distance learning curriculum: a workplace approach. In Proceedings of the 30th European Conference on Cognitive Ergonomics (ECCE '12). Association for Computing Machinery, New York, NY, USA, 185–188. DOI:https://doi.org/10.1145/2448136.2448177_
@@ -62,23 +80,6 @@ _Huynh Tan Hoi. 2019. Using Social Networks for English Teaching and Learning. I
 DOI:https://dl-acm-org.ezproxy.library.uq.edu.au/doi/10.1145/3375959.3375977_
 
 
-## Summary
-In our domain research, we draw some important conclusions:  
-1. A good online learning environment will make students more engaged and active when studying online. (e.g. open discussion forum)  
-2. Students’ effort becomes more important in distance learning. For computer science related domains, visualization tools will bring students a better comprehension.  
-3. Neurotic students will be more willing to adopt online learning, because they will be less anxious and frustrated compared with face-to-face learning.  
-4. Although there are many educational resources with a low cost like MOOCs, the outcome of online learning is not ideal, because students will also become less self-disciplined when using virtual communities and mobile platforms.  
-5. Gamification is a good way to develop students’ self-developed habits.  
-6. Rebecca Vivian believes that in the CS university curriculum, the online team cooperation method needs to be further improved to make the cooperation between team members more smooth.
-7. Xiaobing pointed out that offline learning can be used as a supplement to online learning, so as to make up for the disadvantage that online learning cannot be supervised.
-8. Jinhan pointed out that reducing the difficulty of teaching materials can improve students' interest in online learning.
-9. Gillian put the same group of students in face-to-face and online learning environments to observe their changes. The conclusion shows that students need higher self driving force online to make up for the lack of supervision and interaction.
-10. Stanislav proposed in his paper that lecturers should design small learning units, such as taking 30 minutes as a unit, and require students to complete small executive tasks, so as to avoid the characteristics that students may not concentrate and online learning is easy to be affected by external factors.  
-11. Videos provides visual support of the content that people were learning, and videos helps to explain more clearly and help people understand content more easily.  
-12. Since students have fewer resources while doing self-redirected learning, they could read and engage in active learning, interacting, reflecting, and producing at a study platform. Study together to help each other create new products and reflect on each other.  
-13. Prototype a casual game to encourage students to self-study. One of the powerful ways to help students when they get bored on doing usual studies.  
-14. People at a higher position knew what they needed and have high pressure on themselves which turns to strong motivations and force them to study.
-15. Students with a language barrier are more willing to study online since they can review the recording as many times and they want.
 
 
 
